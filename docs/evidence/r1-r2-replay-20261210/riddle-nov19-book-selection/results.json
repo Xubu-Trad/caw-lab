@@ -1,0 +1,481 @@
+{
+  "book_sha256": "b66cfab2ac8fa274638036caeb9e06518f03798c84661601c95abcfccf50e33f",
+  "token_count": 20208,
+  "matched_cid": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+  "coordinates": [
+    {
+      "i": 1,
+      "loc": [
+        173,
+        21
+      ],
+      "word": "Queen",
+      "rank": 1,
+      "choices": 9
+    },
+    {
+      "i": 2,
+      "loc": [
+        55,
+        4
+      ],
+      "word": "made",
+      "rank": 11,
+      "choices": 716
+    },
+    {
+      "i": 3,
+      "loc": [
+        144,
+        20
+      ],
+      "word": "drawn",
+      "rank": 41,
+      "choices": 621
+    },
+    {
+      "i": 4,
+      "loc": [
+        227,
+        11
+      ],
+      "word": "death",
+      "rank": 85,
+      "choices": 621
+    },
+    {
+      "i": 5,
+      "loc": [
+        99,
+        7
+      ],
+      "word": "Mesopotamian",
+      "rank": 2,
+      "choices": 56
+    },
+    {
+      "i": 6,
+      "loc": [
+        91,
+        2
+      ],
+      "word": "father",
+      "rank": 29,
+      "choices": 845
+    },
+    {
+      "i": 7,
+      "loc": [
+        91,
+        14
+      ],
+      "word": "Uruk",
+      "rank": 10,
+      "choices": 136
+    },
+    {
+      "i": 8,
+      "loc": [
+        121,
+        12
+      ],
+      "word": "in",
+      "rank": 50,
+      "choices": 773
+    },
+    {
+      "i": 9,
+      "loc": [
+        707,
+        16
+      ],
+      "word": "eight",
+      "rank": 3,
+      "choices": 3
+    },
+    {
+      "i": 10,
+      "loc": [
+        710,
+        1
+      ],
+      "word": "After",
+      "rank": 93,
+      "choices": 186
+    },
+    {
+      "i": 11,
+      "loc": [
+        55,
+        3
+      ],
+      "word": "goddess",
+      "rank": 16,
+      "choices": 497
+    },
+    {
+      "i": 12,
+      "loc": [
+        110,
+        13
+      ],
+      "word": "savage",
+      "rank": 56,
+      "choices": 1137
+    },
+    {
+      "i": 13,
+      "loc": [
+        23,
+        2
+      ],
+      "word": "RETURN",
+      "rank": 1,
+      "choices": 8
+    },
+    {
+      "i": 14,
+      "loc": [
+        50,
+        23
+      ],
+      "word": "yet",
+      "rank": 1,
+      "choices": 448
+    },
+    {
+      "i": 15,
+      "loc": [
+        248,
+        2
+      ],
+      "word": "quay",
+      "rank": 2,
+      "choices": 17
+    },
+    {
+      "i": 16,
+      "loc": [
+        396,
+        7
+      ],
+      "word": "axe",
+      "rank": 579,
+      "choices": 1765
+    },
+    {
+      "i": 17,
+      "loc": [
+        406,
+        22
+      ],
+      "word": "eight",
+      "rank": 1,
+      "choices": 3
+    },
+    {
+      "i": 18,
+      "loc": [
+        519,
+        12
+      ],
+      "word": "Mountain",
+      "rank": 19,
+      "choices": 56
+    },
+    {
+      "i": 19,
+      "loc": [
+        637,
+        6
+      ],
+      "word": "drinking",
+      "rank": 323,
+      "choices": 621
+    },
+    {
+      "i": 20,
+      "loc": [
+        695,
+        6
+      ],
+      "word": "sun",
+      "rank": 654,
+      "choices": 1137
+    },
+    {
+      "i": 21,
+      "loc": [
+        627,
+        1
+      ],
+      "word": "Weeps",
+      "rank": 69,
+      "choices": 133
+    },
+    {
+      "i": 22,
+      "loc": [
+        578,
+        14
+      ],
+      "word": "quick",
+      "rank": 15,
+      "choices": 17
+    },
+    {
+      "i": 23,
+      "loc": [
+        360,
+        9
+      ],
+      "word": "ominous",
+      "rank": 266,
+      "choices": 1165
+    },
+    {
+      "i": 24,
+      "loc": [
+        210,
+        11
+      ],
+      "word": "Cedars",
+      "rank": 9,
+      "choices": 19
+    },
+    {
+      "i": 25,
+      "loc": [
+        240,
+        1
+      ],
+      "word": "Long",
+      "rank": 10,
+      "choices": 70
+    },
+    {
+      "i": 26,
+      "loc": [
+        469,
+        3
+      ],
+      "word": "You",
+      "rank": 8,
+      "choices": 28
+    },
+    {
+      "i": 27,
+      "loc": [
+        556,
+        3
+      ],
+      "word": "mother",
+      "rank": 363,
+      "choices": 716
+    },
+    {
+      "i": 28,
+      "loc": [
+        379,
+        12
+      ],
+      "word": "Voice",
+      "rank": 1,
+      "choices": 2
+    },
+    {
+      "i": 29,
+      "loc": [
+        268,
+        2
+      ],
+      "word": "six",
+      "rank": 5,
+      "choices": 13
+    },
+    {
+      "i": 30,
+      "loc": [
+        520,
+        13
+      ],
+      "word": "killed",
+      "rank": 53,
+      "choices": 100
+    },
+    {
+      "i": 31,
+      "loc": [
+        379,
+        12
+      ],
+      "word": "Voice",
+      "rank": 1,
+      "choices": 2
+    },
+    {
+      "i": 32,
+      "loc": [
+        196,
+        3
+      ],
+      "word": "JOURNEY",
+      "rank": 2,
+      "choices": 2
+    },
+    {
+      "i": 33,
+      "loc": [
+        1145,
+        7
+      ],
+      "word": "four",
+      "rank": 8,
+      "choices": 8
+    },
+    {
+      "i": 34,
+      "loc": [
+        1076,
+        7
+      ],
+      "word": "Persian",
+      "rank": 9,
+      "choices": 15
+    },
+    {
+      "i": 35,
+      "loc": [
+        991,
+        12
+      ],
+      "word": "Young",
+      "rank": 27,
+      "choices": 28
+    },
+    {
+      "i": 36,
+      "loc": [
+        869,
+        4
+      ],
+      "word": "measured",
+      "rank": 570,
+      "choices": 716
+    },
+    {
+      "i": 37,
+      "loc": [
+        870,
+        6
+      ],
+      "word": "six",
+      "rank": 9,
+      "choices": 13
+    },
+    {
+      "i": 38,
+      "loc": [
+        137,
+        19
+      ],
+      "word": "under",
+      "rank": 12,
+      "choices": 128
+    },
+    {
+      "i": 39,
+      "loc": [
+        733,
+        7
+      ],
+      "word": "overthrew",
+      "rank": 630,
+      "choices": 1165
+    },
+    {
+      "i": 40,
+      "loc": [
+        790,
+        15
+      ],
+      "word": "three",
+      "rank": 10,
+      "choices": 14
+    },
+    {
+      "i": 41,
+      "loc": [
+        351,
+        8
+      ],
+      "word": "in",
+      "rank": 253,
+      "choices": 773
+    },
+    {
+      "i": 42,
+      "loc": [
+        445,
+        5
+      ],
+      "word": "Queen",
+      "rank": 2,
+      "choices": 9
+    },
+    {
+      "i": 43,
+      "loc": [
+        896,
+        1
+      ],
+      "word": "seven",
+      "rank": 28,
+      "choices": 35
+    },
+    {
+      "i": 44,
+      "loc": [
+        933,
+        1
+      ],
+      "word": "Would",
+      "rank": 117,
+      "choices": 133
+    },
+    {
+      "i": 45,
+      "loc": [
+        1112,
+        2
+      ],
+      "word": "Collective",
+      "rank": 19,
+      "choices": 19
+    },
+    {
+      "i": 46,
+      "loc": [
+        379,
+        12
+      ],
+      "word": "Voice",
+      "rank": 1,
+      "choices": 2
+    }
+  ],
+  "V_options": [
+    [
+      379,
+      12,
+      "Voice"
+    ],
+    [
+      1158,
+      13,
+      "Van"
+    ]
+  ],
+  "terminal_letters": "nenhnrkntrseNtyetngnskssgurexdeYrngdxrwennndee",
+  "terminals_reverse_order": "eednnnewrxdgnrYedxerugssksngnteytNesrtnkrnhnen"
+}

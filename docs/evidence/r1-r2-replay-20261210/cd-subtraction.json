@@ -1,0 +1,156 @@
+{
+  "alignment_samples": {
+    "18": 576,
+    "26": 576,
+    "34": 576,
+    "42": 576,
+    "50": 576,
+    "58": 576,
+    "66": 576,
+    "74": 576
+  },
+  "model_delay": 576,
+  "subtractions": {
+    "27": {
+      "residual_relative_db_LR": [
+        -26.7,
+        -25.42
+      ],
+      "residual_dbfs_LR": [
+        -55.74,
+        -54.78
+      ],
+      "gain_only_relative_db_LR": [
+        -26.47,
+        -25.32
+      ]
+    },
+    "35": {
+      "residual_relative_db_LR": [
+        -31.78,
+        -32.22
+      ],
+      "residual_dbfs_LR": [
+        -60.81,
+        -63.88
+      ],
+      "gain_only_relative_db_LR": [
+        -31.12,
+        -31.12
+      ]
+    },
+    "41": {
+      "residual_relative_db_LR": [
+        -27.89,
+        -27.65
+      ],
+      "residual_dbfs_LR": [
+        -58.63,
+        -60.89
+      ],
+      "gain_only_relative_db_LR": [
+        -27.52,
+        -27.21
+      ]
+    },
+    "43": {
+      "residual_relative_db_LR": [
+        -30.52,
+        -29.92
+      ],
+      "residual_dbfs_LR": [
+        -58.88,
+        -61.11
+      ],
+      "gain_only_relative_db_LR": [
+        -29.75,
+        -29.19
+      ]
+    },
+    "51": {
+      "residual_relative_db_LR": [
+        -30.78,
+        -30.54
+      ],
+      "residual_dbfs_LR": [
+        -58.9,
+        -61.38
+      ],
+      "gain_only_relative_db_LR": [
+        -30.1,
+        -29.88
+      ]
+    },
+    "57": {
+      "residual_relative_db_LR": [
+        -26.77,
+        -27.6
+      ],
+      "residual_dbfs_LR": [
+        -54.04,
+        -53.26
+      ],
+      "gain_only_relative_db_LR": [
+        -26.61,
+        -27.49
+      ]
+    }
+  },
+  "tones_L_R_mid_side": {
+    "30": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "43": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "54": [
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "strip_4_8_s": {
+    "30": [
+      0.0752,
+      125,
+      399
+    ],
+    "43": [
+      0.08,
+      136,
+      399
+    ],
+    "53": [
+      0.0553,
+      355,
+      399
+    ]
+  },
+  "strip_4_8_16_s_target": [
+    0.0973,
+    39,
+    399
+  ],
+  "injected_strip_peak_dbfs_-70": [
+    0.8444,
+    0,
+    399
+  ],
+  "injected_strip_peak_dbfs_-80": [
+    0.4563,
+    0,
+    399
+  ],
+  "injected_strip_peak_dbfs_-90": [
+    0.0992,
+    33,
+    399
+  ]
+}

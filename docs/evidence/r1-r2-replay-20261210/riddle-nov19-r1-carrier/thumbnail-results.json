@@ -1,0 +1,63 @@
+{
+  "thumbnail_sha256": "d01b9f33ccbfbee1851c3c771df07536238340841a8d31feb913cfcadfac88d1",
+  "target_pixels": 1536,
+  "calibration_pixels": 52224,
+  "caption_nonzero_ink_pixels": 2402,
+  "selected_on_background": "HAMMING",
+  "caption_absolute_errors": {
+    "NEAREST": {
+      "no_overlay": 12112,
+      "background_error": 838858,
+      "actual": 12415,
+      "horizontal_flip": 12711,
+      "vertical_flip": 13393,
+      "cyclic_right_12": 13198,
+      "cyclic_down_10": 12813
+    },
+    "BOX": {
+      "no_overlay": 5620,
+      "background_error": 443567,
+      "actual": 4651,
+      "horizontal_flip": 5146,
+      "vertical_flip": 5485,
+      "cyclic_right_12": 5691,
+      "cyclic_down_10": 5172
+    },
+    "BILINEAR": {
+      "no_overlay": 5737,
+      "background_error": 421210,
+      "actual": 4467,
+      "horizontal_flip": 5138,
+      "vertical_flip": 4826,
+      "cyclic_right_12": 5010,
+      "cyclic_down_10": 4832
+    },
+    "HAMMING": {
+      "no_overlay": 5175,
+      "background_error": 370590,
+      "actual": 4193,
+      "horizontal_flip": 5029,
+      "vertical_flip": 4681,
+      "cyclic_right_12": 5068,
+      "cyclic_down_10": 4534
+    },
+    "BICUBIC": {
+      "no_overlay": 5064,
+      "background_error": 397881,
+      "actual": 4214,
+      "horizontal_flip": 5042,
+      "vertical_flip": 4920,
+      "cyclic_right_12": 4987,
+      "cyclic_down_10": 4706
+    },
+    "LANCZOS": {
+      "no_overlay": 5308,
+      "background_error": 459825,
+      "actual": 4558,
+      "horizontal_flip": 5470,
+      "vertical_flip": 5033,
+      "cyclic_right_12": 5329,
+      "cyclic_down_10": 5072
+    }
+  }
+}

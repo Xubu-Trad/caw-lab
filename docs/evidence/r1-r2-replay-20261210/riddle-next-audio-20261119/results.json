@@ -1,0 +1,286 @@
+{
+  "cd_reference": {
+    "mid": {
+      "aligned_windows": 1330,
+      "r1_minus_reference_seconds": 0.012,
+      "bands": {
+        "500-3000": {
+          "r1_median_db_per_bin": -61.03,
+          "reference_median_db_per_bin": -61.0,
+          "half_second_db_envelope_r": 0.9998,
+          "reversed_envelope_r": 0.1994,
+          "median_bin_coherence": 0.9814,
+          "ten_second_shift_control_coherence": 0.0004
+        },
+        "15000-18000": {
+          "r1_median_db_per_bin": -109.11,
+          "reference_median_db_per_bin": -106.48,
+          "half_second_db_envelope_r": 0.9283,
+          "reversed_envelope_r": -0.0433,
+          "median_bin_coherence": 0.4161,
+          "ten_second_shift_control_coherence": 0.0001
+        },
+        "18000-19000": {
+          "r1_median_db_per_bin": -107.4,
+          "reference_median_db_per_bin": -100.89,
+          "half_second_db_envelope_r": 0.5485,
+          "reversed_envelope_r": -0.0629,
+          "median_bin_coherence": 0.1407,
+          "ten_second_shift_control_coherence": 0.0002
+        },
+        "19000-19500": {
+          "r1_median_db_per_bin": -104.72,
+          "reference_median_db_per_bin": -98.85,
+          "half_second_db_envelope_r": 0.3086,
+          "reversed_envelope_r": -0.0461,
+          "median_bin_coherence": 0.1141,
+          "ten_second_shift_control_coherence": 0.0006
+        },
+        "19500-19600": {
+          "r1_median_db_per_bin": -110.83,
+          "reference_median_db_per_bin": -98.19,
+          "half_second_db_envelope_r": 0.2096,
+          "reversed_envelope_r": -0.0282,
+          "median_bin_coherence": 0.0361,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "19600-19700": {
+          "r1_median_db_per_bin": -111.85,
+          "reference_median_db_per_bin": -97.87,
+          "half_second_db_envelope_r": 0.1492,
+          "reversed_envelope_r": 0.0258,
+          "median_bin_coherence": 0.0005,
+          "ten_second_shift_control_coherence": 0.0012
+        },
+        "19700-20000": {
+          "r1_median_db_per_bin": -111.68,
+          "reference_median_db_per_bin": -97.54,
+          "half_second_db_envelope_r": 0.0326,
+          "reversed_envelope_r": -0.0524,
+          "median_bin_coherence": 0.0005,
+          "ten_second_shift_control_coherence": 0.0006
+        },
+        "20000-21000": {
+          "r1_median_db_per_bin": -110.87,
+          "reference_median_db_per_bin": -96.58,
+          "half_second_db_envelope_r": -0.073,
+          "reversed_envelope_r": 0.0575,
+          "median_bin_coherence": 0.0006,
+          "ten_second_shift_control_coherence": 0.0006
+        }
+      }
+    },
+    "side": {
+      "aligned_windows": 1330,
+      "r1_minus_reference_seconds": 0.012,
+      "bands": {
+        "500-3000": {
+          "r1_median_db_per_bin": -66.99,
+          "reference_median_db_per_bin": -67.01,
+          "half_second_db_envelope_r": 0.9996,
+          "reversed_envelope_r": 0.2416,
+          "median_bin_coherence": 0.9699,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "15000-18000": {
+          "r1_median_db_per_bin": -114.15,
+          "reference_median_db_per_bin": -111.1,
+          "half_second_db_envelope_r": 0.9648,
+          "reversed_envelope_r": -0.0336,
+          "median_bin_coherence": 0.159,
+          "ten_second_shift_control_coherence": 0.0
+        },
+        "18000-19000": {
+          "r1_median_db_per_bin": -110.82,
+          "reference_median_db_per_bin": -105.89,
+          "half_second_db_envelope_r": 0.7485,
+          "reversed_envelope_r": -0.0379,
+          "median_bin_coherence": 0.0432,
+          "ten_second_shift_control_coherence": 0.0002
+        },
+        "19000-19500": {
+          "r1_median_db_per_bin": -109.25,
+          "reference_median_db_per_bin": -103.89,
+          "half_second_db_envelope_r": 0.5967,
+          "reversed_envelope_r": -0.0393,
+          "median_bin_coherence": 0.0173,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "19500-19600": {
+          "r1_median_db_per_bin": -111.57,
+          "reference_median_db_per_bin": -103.17,
+          "half_second_db_envelope_r": 0.4211,
+          "reversed_envelope_r": -0.0635,
+          "median_bin_coherence": 0.01,
+          "ten_second_shift_control_coherence": 0.0004
+        },
+        "19600-19700": {
+          "r1_median_db_per_bin": -111.86,
+          "reference_median_db_per_bin": -102.95,
+          "half_second_db_envelope_r": 0.2276,
+          "reversed_envelope_r": 0.0037,
+          "median_bin_coherence": 0.001,
+          "ten_second_shift_control_coherence": 0.0005
+        },
+        "19700-20000": {
+          "r1_median_db_per_bin": -111.69,
+          "reference_median_db_per_bin": -102.62,
+          "half_second_db_envelope_r": -0.0169,
+          "reversed_envelope_r": -0.0874,
+          "median_bin_coherence": 0.0005,
+          "ten_second_shift_control_coherence": 0.0005
+        },
+        "20000-21000": {
+          "r1_median_db_per_bin": -110.88,
+          "reference_median_db_per_bin": -101.6,
+          "half_second_db_envelope_r": 0.0532,
+          "reversed_envelope_r": 0.0562,
+          "median_bin_coherence": 0.0003,
+          "ten_second_shift_control_coherence": 0.0006
+        }
+      }
+    }
+  },
+  "festival_2019": {
+    "mid": {
+      "aligned_windows": 1090,
+      "r1_minus_reference_seconds": 18.511,
+      "bands": {
+        "500-3000": {
+          "r1_median_db_per_bin": -59.29,
+          "reference_median_db_per_bin": -55.14,
+          "half_second_db_envelope_r": 0.9995,
+          "reversed_envelope_r": 0.0211,
+          "median_bin_coherence": 0.9749,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "15000-18000": {
+          "r1_median_db_per_bin": -109.59,
+          "reference_median_db_per_bin": -109.33,
+          "half_second_db_envelope_r": 0.828,
+          "reversed_envelope_r": -0.0247,
+          "median_bin_coherence": 0.178,
+          "ten_second_shift_control_coherence": 0.0
+        },
+        "18000-19000": {
+          "r1_median_db_per_bin": -109.64,
+          "reference_median_db_per_bin": -132.68,
+          "half_second_db_envelope_r": 0.3377,
+          "reversed_envelope_r": -0.0061,
+          "median_bin_coherence": 0.01,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "19000-19500": {
+          "r1_median_db_per_bin": -107.01,
+          "reference_median_db_per_bin": -132.62,
+          "half_second_db_envelope_r": -0.156,
+          "reversed_envelope_r": 0.0656,
+          "median_bin_coherence": 0.0004,
+          "ten_second_shift_control_coherence": 0.0008
+        },
+        "19500-19600": {
+          "r1_median_db_per_bin": -111.41,
+          "reference_median_db_per_bin": -132.84,
+          "half_second_db_envelope_r": 0.055,
+          "reversed_envelope_r": 0.044,
+          "median_bin_coherence": 0.0005,
+          "ten_second_shift_control_coherence": 0.0004
+        },
+        "19600-19700": {
+          "r1_median_db_per_bin": -111.95,
+          "reference_median_db_per_bin": -132.73,
+          "half_second_db_envelope_r": 0.0127,
+          "reversed_envelope_r": 0.1673,
+          "median_bin_coherence": 0.0004,
+          "ten_second_shift_control_coherence": 0.0006
+        },
+        "19700-20000": {
+          "r1_median_db_per_bin": -111.68,
+          "reference_median_db_per_bin": -132.69,
+          "half_second_db_envelope_r": 0.139,
+          "reversed_envelope_r": -0.032,
+          "median_bin_coherence": 0.0003,
+          "ten_second_shift_control_coherence": 0.0007
+        },
+        "20000-21000": {
+          "r1_median_db_per_bin": -110.88,
+          "reference_median_db_per_bin": -132.71,
+          "half_second_db_envelope_r": 0.0344,
+          "reversed_envelope_r": 0.0528,
+          "median_bin_coherence": 0.0005,
+          "ten_second_shift_control_coherence": 0.0007
+        }
+      }
+    },
+    "side": {
+      "aligned_windows": 1090,
+      "r1_minus_reference_seconds": 18.511,
+      "bands": {
+        "500-3000": {
+          "r1_median_db_per_bin": -64.72,
+          "reference_median_db_per_bin": -60.54,
+          "half_second_db_envelope_r": 0.9996,
+          "reversed_envelope_r": 0.0206,
+          "median_bin_coherence": 0.961,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "15000-18000": {
+          "r1_median_db_per_bin": -113.9,
+          "reference_median_db_per_bin": -111.84,
+          "half_second_db_envelope_r": 0.8456,
+          "reversed_envelope_r": -0.0729,
+          "median_bin_coherence": 0.0818,
+          "ten_second_shift_control_coherence": 0.0
+        },
+        "18000-19000": {
+          "r1_median_db_per_bin": -111.35,
+          "reference_median_db_per_bin": -132.72,
+          "half_second_db_envelope_r": 0.4077,
+          "reversed_envelope_r": -0.0128,
+          "median_bin_coherence": 0.0084,
+          "ten_second_shift_control_coherence": 0.0002
+        },
+        "19000-19500": {
+          "r1_median_db_per_bin": -109.42,
+          "reference_median_db_per_bin": -132.72,
+          "half_second_db_envelope_r": 0.0705,
+          "reversed_envelope_r": -0.0791,
+          "median_bin_coherence": 0.0008,
+          "ten_second_shift_control_coherence": 0.0008
+        },
+        "19500-19600": {
+          "r1_median_db_per_bin": -111.84,
+          "reference_median_db_per_bin": -132.79,
+          "half_second_db_envelope_r": -0.0991,
+          "reversed_envelope_r": 0.0282,
+          "median_bin_coherence": 0.0003,
+          "ten_second_shift_control_coherence": 0.0004
+        },
+        "19600-19700": {
+          "r1_median_db_per_bin": -111.92,
+          "reference_median_db_per_bin": -132.84,
+          "half_second_db_envelope_r": 0.0747,
+          "reversed_envelope_r": -0.0574,
+          "median_bin_coherence": 0.0007,
+          "ten_second_shift_control_coherence": 0.0003
+        },
+        "19700-20000": {
+          "r1_median_db_per_bin": -111.68,
+          "reference_median_db_per_bin": -132.81,
+          "half_second_db_envelope_r": -0.087,
+          "reversed_envelope_r": 0.1047,
+          "median_bin_coherence": 0.0006,
+          "ten_second_shift_control_coherence": 0.0008
+        },
+        "20000-21000": {
+          "r1_median_db_per_bin": -110.86,
+          "reference_median_db_per_bin": -132.79,
+          "half_second_db_envelope_r": -0.1481,
+          "reversed_envelope_r": -0.0054,
+          "median_bin_coherence": 0.0007,
+          "ten_second_shift_control_coherence": 0.0008
+        }
+      }
+    }
+  }
+}

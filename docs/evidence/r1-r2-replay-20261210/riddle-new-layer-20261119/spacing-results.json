@@ -1,0 +1,74 @@
+{
+  "orginal": {
+    "tablet_verse": [
+      {
+        "offset_zero_based": 36,
+        "line_one_based": 1
+      }
+    ],
+    "audio_manifesto": [
+      {
+        "offset_zero_based": 3803,
+        "line_one_based": 54
+      }
+    ],
+    "R2_text": []
+  },
+  "first_verse_line_tokens": [
+    "The",
+    "archievest",
+    "speaks",
+    "truest",
+    "of",
+    "the",
+    "orginal",
+    "11,",
+    "but",
+    "not",
+    "the",
+    "12th"
+  ],
+  "manifesto_line_count": 155,
+  "indent_depth_counts": {
+    "1": 12,
+    "2": 15,
+    "3": 6
+  },
+  "tab_only_lines": [
+    52,
+    55
+  ],
+  "ternary_paired_forward_reverse": {
+    "012": [
+      "ABJABWWWZWN",
+      "NOROOOJABJA"
+    ],
+    "021": [
+      "ACSACRRROR ",
+      " ZWZZZSACSA"
+    ],
+    "102": [
+      "NMENMSSSYSA",
+      "ACICCCENMEN"
+    ],
+    "120": [
+      "NOWNOIIICI ",
+      " YSYYYWNOWN"
+    ],
+    "201": [
+      " YI YJJJMJA",
+      "ABEBBBI YI "
+    ],
+    "210": [
+      " ZR ZEEEBEN",
+      "NMJMMMR ZR "
+    ]
+  },
+  "trailing_space_count": 91,
+  "trailing_space_forward_reverse_inverted_reverse_inverted": [
+    "WDMO4C53FVWZ2R3MV6KWJO24NP66XKW",
+    "NK5PP6WHLOSNKPVG3RLTNVU3XIHOGYN",
+    "J4TRD5CE2KJGFOETKBVJWRFDSQBBIVJ",
+    "SVCQQBJYURNSVQKZEOUMSKLEIXYRZHS"
+  ]
+}

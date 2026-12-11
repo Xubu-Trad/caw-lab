@@ -14,6 +14,8 @@ We keep this record so the next hunter can start with the same clues, repeat the
 
 ## New findings
 
+**December 10, 2026.** All 800 strip cell centers are accounted for. Across the full recording, 78 of 199 shuffled strips matched or beat the observed score. [Replay the tablet and audio comparisons](docs/evidence/r1-r2-replay-20261210/README.md).
+
 **November 19, 2026 · The hunters’ June 9 download account.** Ten located the archived thread where hunters shared the audio address and described opening its hidden file. His independent audio replay also matched the final 500 bytes, including both copies of the CAW comment. [Read the June capture, the `orginal` correction, the two caption readings and the `hoof dovoi` test](docs/evidence/r1-ten-june-20261119/README.md).
 
 **November 18, 2026 · Who used the name “ryo”?** In a 2021 essay, Ryoshi quoted people calling them “ryo” and wrote “I am a nobody”. Both words turn up in the R1 audio tags. An April 2022 interview confirms the nickname. The sources leave “Ryoshi Operating System” and the meaning of `0.43` open. [Read the dated sources and the software-label check](docs/evidence/r1-ryoshi-sources-20261118/README.md).

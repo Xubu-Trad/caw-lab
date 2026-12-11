@@ -1,0 +1,18 @@
+{
+  "pcmSha256": "9a50dfecbbe8612b6470f804e6a752d2d98ad43c2daae126fd80fc4bf094086d",
+  "carrierBytes": 6491116,
+  "alignmentCount": 16,
+  "encryptedStart": 26,
+  "encryptedEndExclusive": 21258,
+  "markerOffsets": [
+    26,
+    21254
+  ],
+  "controlInjectedAt": 21295,
+  "controlDetectedOffsets": [
+    26,
+    21254,
+    21295,
+    21339
+  ]
+}

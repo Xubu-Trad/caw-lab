@@ -1,0 +1,46 @@
+{
+  "input_sha256": {
+    "Proposalforadecentralizedcoupfortehpplbytehppl.png": "889253e7fa85f5e5fd05622b8a105fd61acf83bdfdae3e600bdfedd173b2da41",
+    "pixelalpha.png": "5425e0d59fd558e6716246e770688536cbeb448fcb6856f1b4a49b28ac494fba",
+    "fc4.png": "10b90d05d9b99b7bf3203bef3f30d35374de9223356853103db20ccb65738736",
+    "enkidu.txt": "4f4edfdece802b300aeab48932b115d83eb04575753bfd128a3cc47c5cc25b19",
+    "The Epic Of Gilgamesh.txt": "9ea58b18575a0d30b052ecdda55c98c1fcf5e576a591dc6c4fe392b9beee7777"
+  },
+  "coordinate_bytes": 290,
+  "coordinate_red_samples": 774,
+  "pixelalpha_thresholded_center_samples_matched": 1280,
+  "exhaustive_split_and_first_gap_fits": [
+    [
+      640,
+      12
+    ]
+  ],
+  "nearest_neighbor_mismatching_native_columns_zero_based": [
+    5506
+  ],
+  "affine_keys": 312,
+  "beep_outputs": [
+    "beep deheu"
+  ],
+  "full_affine_phrases_in_book_and_manifesto_respectively": [
+    [],
+    []
+  ],
+  "label_and_gap_key_tests": {
+    "gap widths used as affine coefficients (7 is invertible)": [
+      "jggv hgdgq"
+    ],
+    "version digits used as affine coefficients (3 is invertible)": [
+      "zuut nupuc"
+    ],
+    "displacement of plus or minus 43": [
+      "yffw ufmfz",
+      "qxxo mxexr"
+    ],
+    "repeating RYOOS key, subtract or add": [
+      "qqar lxxau",
+      "ymct vftcw"
+    ]
+  },
+  "tested_keyed_phrases_found_in_either_source": []
+}

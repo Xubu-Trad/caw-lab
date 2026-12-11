@@ -1,0 +1,68 @@
+{
+  "controls": {
+    "offset_0_parity_good": {
+      "plausible_leader_grid_positions": 27,
+      "headers": [
+        {
+          "seconds": 0.25,
+          "code": 44
+        }
+      ]
+    },
+    "offset_111_parity_good": {
+      "plausible_leader_grid_positions": 27,
+      "headers": [
+        {
+          "seconds": 0.25,
+          "code": 44
+        }
+      ]
+    },
+    "offset_77_parity_bad": {
+      "plausible_leader_grid_positions": 26,
+      "headers": []
+    }
+  },
+  "r1": {
+    "left": {
+      "forward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      },
+      "backward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      }
+    },
+    "right": {
+      "forward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      },
+      "backward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      }
+    },
+    "mid": {
+      "forward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      },
+      "backward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      }
+    },
+    "side": {
+      "forward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      },
+      "backward": {
+        "plausible_leader_grid_positions": 0,
+        "headers": []
+      }
+    }
+  }
+}

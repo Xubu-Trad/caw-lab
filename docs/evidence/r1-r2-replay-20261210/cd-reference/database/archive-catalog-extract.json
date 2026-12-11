@@ -1,0 +1,192 @@
+{
+  "sources": [
+    "https://archive.org/metadata/reservierte-musik-2004/metadata",
+    "https://archive.org/metadata/reservierte-musik-2004/files"
+  ],
+  "metadata": {
+    "identifier": "reservierte-musik-2004",
+    "collection": "opensource_audio",
+    "title": "reservierte Musik 2004",
+    "addeddate": "2026-08-25 02:35:34",
+    "publicdate": "2026-08-25 02:35:34",
+    "rights": null,
+    "licenseurl": null,
+    "creator": null
+  },
+  "catalogTotals": [
+    {
+      "Name": "Flac",
+      "Count": 27
+    },
+    {
+      "Name": "JPEG",
+      "Count": 1
+    },
+    {
+      "Name": "PNG",
+      "Count": 27
+    },
+    {
+      "Name": "Spectrogram",
+      "Count": 27
+    },
+    {
+      "Name": "VBR MP3",
+      "Count": 27
+    }
+  ],
+  "track14": {
+    "name": "La musica a Milano al tempo di Leonardo da Vinci -  La figurazione delle cose invisibili (1452 - 1519)/14. Leonardo da Vinci  -  Tre rebus musicali.flac",
+    "source": "original",
+    "mtime": "1787637755",
+    "size": "9272290",
+    "md5": "5e3d13dbdaf4dd4c2ca199a2ab049e91",
+    "crc32": "972aab52",
+    "sha1": "b7846780490a9014c44afce49776366e154d02d8",
+    "format": "Flac",
+    "length": "135.2",
+    "viruscheck": "1787641787",
+    "track": "14",
+    "title": "Leonardo da Vinci : Tre rebus musicali",
+    "artist": "Massimo Lonardi",
+    "album": "La musica a Milano al tempo di Leonardo da Vinci: La figurazione delle cose invisibili (1452 - 1519)",
+    "genre": "Classique"
+  },
+  "albumFlacDurations": [
+    {
+      "track": "1",
+      "length": "172.09",
+      "mtime": "1787637391"
+    },
+    {
+      "track": "2",
+      "length": "157.55",
+      "mtime": "1787637429"
+    },
+    {
+      "track": "3",
+      "length": "96.15",
+      "mtime": "1787637447"
+    },
+    {
+      "track": "4",
+      "length": "108.29",
+      "mtime": "1787637477"
+    },
+    {
+      "track": "5",
+      "length": "129.63",
+      "mtime": "1787637507"
+    },
+    {
+      "track": "6",
+      "length": "106.84",
+      "mtime": "1787637527"
+    },
+    {
+      "track": "7",
+      "length": "222.8",
+      "mtime": "1787637562"
+    },
+    {
+      "track": "8",
+      "length": "82.27",
+      "mtime": "1787637584"
+    },
+    {
+      "track": "9",
+      "length": "130.19",
+      "mtime": "1787637610"
+    },
+    {
+      "track": "10",
+      "length": "53.37",
+      "mtime": "1787637626"
+    },
+    {
+      "track": "11",
+      "length": "71.09",
+      "mtime": "1787637644"
+    },
+    {
+      "track": "12",
+      "length": "208.32",
+      "mtime": "1787637694"
+    },
+    {
+      "track": "13",
+      "length": "164.25",
+      "mtime": "1787637719"
+    },
+    {
+      "track": "14",
+      "length": "135.2",
+      "mtime": "1787637755"
+    },
+    {
+      "track": "15",
+      "length": "175.43",
+      "mtime": "1787637791"
+    },
+    {
+      "track": "16",
+      "length": "179.48",
+      "mtime": "1787637839"
+    },
+    {
+      "track": "17",
+      "length": "117.75",
+      "mtime": "1787637869"
+    },
+    {
+      "track": "18",
+      "length": "130.43",
+      "mtime": "1787637889"
+    },
+    {
+      "track": "19",
+      "length": "108.72",
+      "mtime": "1787637913"
+    },
+    {
+      "track": "20",
+      "length": "154.51",
+      "mtime": "1787637933"
+    },
+    {
+      "track": "21",
+      "length": "100.44",
+      "mtime": "1787637961"
+    },
+    {
+      "track": "22",
+      "length": "186.59",
+      "mtime": "1787638010"
+    },
+    {
+      "track": "23",
+      "length": "146.96",
+      "mtime": "1787638051"
+    },
+    {
+      "track": "24",
+      "length": "162.05",
+      "mtime": "1787638082"
+    },
+    {
+      "track": "25",
+      "length": "100.47",
+      "mtime": "1787638100"
+    },
+    {
+      "track": "26",
+      "length": "150.77",
+      "mtime": "1787638130"
+    },
+    {
+      "track": "27",
+      "length": "182.32",
+      "mtime": "1787638186"
+    }
+  ]
+}

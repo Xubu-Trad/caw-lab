@@ -1,0 +1,148 @@
+{
+  "announcing_id": "zrUfKaKV",
+  "announcing_value_wei": "999000000000000000",
+  "ciphertext_hex_characters": 2884,
+  "nine_column_quotient": 320,
+  "nine_column_remainder": 4,
+  "zero_offset_9": {
+    "first": "e lp was relocked.",
+    "last": "gl anons. th",
+    "rotate_final_two_bytes_to_front_matches": true
+  },
+  "source_driven_controls": [
+    {
+      "step": 1,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "a7f4839ffa14040e5a68d05ba668826ddcbda9bcdf28f5f8e5a59390a898d92c",
+        "printable_or_lf": 1407,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "a7f4839ffa14040e5a68d05ba668826ddcbda9bcdf28f5f8e5a59390a898d92c",
+        "printable_or_lf": 1407,
+        "equals_published_plaintext": false
+      }
+    },
+    {
+      "step": 2,
+      "positions_covered": 1442
+    },
+    {
+      "step": 3,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "2ca28ecce1b3f0a920bd80ffe17d06cd27907671875b08a53d654db01387ba8b",
+        "printable_or_lf": 1398,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "2987fc46082fc75b6bafbac18c0442a12ae0f77592fba72b6450bfd6ea0ce4ae",
+        "printable_or_lf": 608,
+        "equals_published_plaintext": false
+      }
+    },
+    {
+      "step": 4,
+      "positions_covered": 721
+    },
+    {
+      "step": 5,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "2ba553c4e8e4489649d87da595cb8f84edcd85333a6c97727a13350ed25f3036",
+        "printable_or_lf": 1407,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "70c324db8d5b5e722e5f50c969c16b267dd9e6cedb4bb42538ff6816daba852f",
+        "printable_or_lf": 1407,
+        "equals_published_plaintext": false
+      }
+    },
+    {
+      "step": 6,
+      "positions_covered": 1442
+    },
+    {
+      "step": 7,
+      "positions_covered": 412
+    },
+    {
+      "step": 8,
+      "positions_covered": 721
+    },
+    {
+      "step": 9,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "f8aeadf1d0f7933a5ae87ccc22ca4d0ad41ee038da85f785bb7a15feb7f8a12f",
+        "printable_or_lf": 1442,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "2a77d034354b3ee698dd0266f93dfd5627e033cb8f79ec891498b80b7eab0e52",
+        "printable_or_lf": 1442,
+        "equals_published_plaintext": true
+      },
+      "backwards_from_remainder": {
+        "sha256": "92c844a585317d83f6db458b3aa2f7d9f45f8833f2d602bf38c58001586b9c5f",
+        "printable_or_lf": 1398,
+        "equals_published_plaintext": false
+      }
+    },
+    {
+      "step": 99,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "94f474e4dc4cd132c6d7956db60bf6126958e7491d98ff82b7a2260d28176174",
+        "printable_or_lf": 1401,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "76724ee936cf136084ed598ef556622a4677a2cfb536a8f2058c5424076f8f89",
+        "printable_or_lf": 608,
+        "equals_published_plaintext": false
+      },
+      "backwards_from_remainder": {
+        "sha256": "ca5067a53a160e0ed7a46754b8e2252a64610a3066d8c014666e2e09e220bd78",
+        "printable_or_lf": 608,
+        "equals_published_plaintext": false
+      }
+    },
+    {
+      "step": 999,
+      "positions_covered": 2884,
+      "start_zero": {
+        "sha256": "361ea07549b7971ba4a2714e9041ac4ced190351f72ffb0eb64f935aef3060ac",
+        "printable_or_lf": 1397,
+        "equals_published_plaintext": false
+      },
+      "start_at_remainder": {
+        "sha256": "dfe3d806f7c0fe1ce4124854632d672d5fc0f43a878c343c6b5cb843603a05e6",
+        "printable_or_lf": 1397,
+        "equals_published_plaintext": false
+      },
+      "backwards_from_remainder": {
+        "sha256": "7b0431c24588db0033c01de7cc48b358ec83f816a5a548dbfec73c34a0a62e62",
+        "printable_or_lf": 1404,
+        "equals_published_plaintext": false
+      }
+    }
+  ],
+  "printed_rows": 15,
+  "empty_rows": 6,
+  "nonempty_rows": 9,
+  "only_consecutive_repetitions": [
+    {
+      "token": "very",
+      "length": 4
+    }
+  ],
+  "total_very_occurrences": 5,
+  "line_endings": {
+    "lf": 14,
+    "cr": 0,
+    "trailing_newline": false
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "audio": {
+    "exact_audio_copies": [
+      "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+      "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV (2)",
+      "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV.ape",
+      "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV.ape.stripped"
+    ],
+    "bytes": 8968236,
+    "sha256": "57674107710cdac58fe68b30cb3c05e3334ece55bc0d71deba84ccd2a8fb3575",
+    "unixfs_dag_pb_cidv0_35_chunks": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+    "control_last_bit_changed_cid": "QmacgnYpjkPGGkkq9EyCM8oZ4JPcA664ehXpy3q2xZDxC8",
+    "version": 3990,
+    "flags": 32,
+    "frames": 89,
+    "encoded_frames_start_byte": 432,
+    "encoded_frame_bytes": 8967804,
+    "separate_wav_header_bytes": 0,
+    "separate_wav_tail_bytes": 0,
+    "descriptor_md5_recomputed": "976de50c2b2e7b3c1f45e2deca6d655d",
+    "pcm": {
+      "bytes": 25964464,
+      "sha256": "9a50dfecbbe8612b6470f804e6a752d2d98ad43c2daae126fd80fc4bf094086d",
+      "samples_per_channel": 6491116,
+      "channels": 2,
+      "sample_rate": 48000,
+      "bits": 16
+    },
+    "pcm_tail": {
+      "offset": 25963964,
+      "sha256": "bdae1720729520529d098b2ee8d7e504b9e1e69350b2c70f4fb87d38e207c2e4",
+      "riff_info": {
+        "INAM": "Gilgamesh's Lover",
+        "IPRD": "Teh eyes to see. ",
+        "IART": "nobody",
+        "ICMT": "CAW Is a decentralized social clearing house of trustless interaction ",
+        "ICRD": "2020",
+        "IGNR": "hoof dovoi",
+        "ISFT": "RYO OS 0.43 (libsndfile-1.0.31)",
+        "ITRK": "7"
+      },
+      "id3v23": {
+        "TPE1": "nobody",
+        "TIT2": "Gilgamesh's Lover",
+        "COMM": "CAW Is a decentralized social clearing house of trustless interaction ",
+        "TALB": "Teh eyes to see. ",
+        "TDRC": "2020",
+        "TXXX": "Software\u0000RYO OS 0.43",
+        "TRCK": "7",
+        "TCON": "hoof dovoi"
+      }
+    },
+    "text_derivatives": {
+      "exactly_recreated": [
+        "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV.txt",
+        "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV.ape.txt"
+      ],
+      "bytes": 8968098,
+      "sha256": "ea7c96accf476e389aade152efca89bdb92c4c4852e257cb6fe4da8e05b1d263",
+      "recipe": "Collapse CRLF to LF twice (including one CRCRLF). Then NUL and BEL become space; VT and CR become LF."
+    }
+  },
+  "r1_manifesto": {
+    "public_password_matches_embedded_verifier": true,
+    "decrypted_file": "enkidu.txt",
+    "declared_bytes": 21192,
+    "sha256": "4f4edfdece802b300aeab48932b115d83eb04575753bfd128a3cc47c5cc25b19",
+    "equals_both_loose_files": true,
+    "unmasked_hex_equals": "maniifesto encoded hex string.txt",
+    "unmasked_hex_sha256": "31344ddefad096833a41368212e22ba6bfda180fa4f273899038b289b4ad6c3c",
+    "plaintext_bytes": 10596,
+    "preserved_plaintext_sha256": "03fa37cfe06c7d06d590020e9fcf8c67b4131671c10d48a6f1ef0283df8cfb22",
+    "single_space_for_each_tab_sha256": "836c98641fd1222156d49c68d210d9860319b323f890b5af82860ac14aba366c",
+    "tabs": 60,
+    "lines_with_tabs": 33,
+    "all_tabs_at_start_of_lines": true,
+    "lines_lf": 155,
+    "decoded_first_line": "A Manifesto on a Decentralized Social Clearing House ...(AKA) CAW ",
+    "contains_exact_audio_comment": false,
+    "mooning_offset": 7759,
+    "moonning_offset": -1
+  },
+  "r2": {
+    "source_sha256": "18f043170bc47a7d3aa9ee6989fe964803d240c90d62717b7fb7ad16539acd76",
+    "hex_digits": 2884,
+    "binary_input_sha256": "a7f4839ffa14040e5a68d05ba668826ddcbda9bcdf28f5f8e5a59390a898d92c",
+    "plaintext_bytes": 1442,
+    "plaintext_sha256": "2a77d034354b3ee698dd0266f93dfd5627e033cb8f79ec891498b80b7eab0e52",
+    "whitespace_delimited_words": 273,
+    "starts_with": "the lp was relocked.",
+    "ends_with": "gl anons. ",
+    "matches_byte_and_nibble_formulas": true,
+    "inverse_roundtrip_all_hex_digits": true,
+    "offset_320_space_matches_linear_and_eligible": [
+      216,
+      255
+    ],
+    "offset_320_space_matches_circular_and_eligible": [
+      276,
+      319
+    ],
+    "single_byte_xor_best_printable_ascii_count": 1433,
+    "one_maximizing_xor_value_decimal": 65,
+    "unmodified_cipher_printable_ascii_count": 1407,
+    "high_nibble_frequency": {
+      "0": 14,
+      "2": 319,
+      "3": 3,
+      "4": 5,
+      "5": 4,
+      "6": 734,
+      "7": 363
+    }
+  },
+  "community_midi": {
+    "file": "teh song.midi",
+    "sha256": "95f27704bfc8192cc0087a6034c3f6addb488ab0a9bba9435682b4f26045bcc9",
+    "bytes": 11840,
+    "format_tracks_division": [
+      1,
+      11,
+      197
+    ],
+    "sequencer_text": "Sequenced by www.melobytes.com"
+  }
+}

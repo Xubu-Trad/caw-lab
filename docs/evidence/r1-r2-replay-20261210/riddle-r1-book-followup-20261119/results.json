@@ -1,0 +1,123 @@
+{
+  "reflection_coordinates": [
+    [
+      63,
+      11
+    ],
+    [
+      922,
+      10
+    ]
+  ],
+  "first_reflection_nonblank_row": 63,
+  "named_creation_nonblank_row": 70,
+  "password_candidate_from_subject": "enkidu",
+  "audio_password_checks": {
+    "enkidu": true,
+    "gilgamesh": false,
+    "enlil": false,
+    "reflection": false,
+    "primal": false
+  },
+  "book_directions": {
+    "original": {
+      "initials": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+      "coordinates_outside_line": 0,
+      "cidv0": true,
+      "reverse_order_is_cidv0": false
+    },
+    "from_line_ends": {
+      "initials": "baIspetCasatRnatlwWIyhstOs7bowbTSalh6otoaodmob",
+      "coordinates_outside_line": 0,
+      "cidv0": false,
+      "reverse_order_is_cidv0": false
+    },
+    "from_last_line": {
+      "initials": "saihaTatwGGtT??ts???o??ddBosuhslir?ym?mtaspGas",
+      "coordinates_outside_line": 9,
+      "cidv0": false,
+      "reverse_order_is_cidv0": false
+    },
+    "both_reflected": {
+      "initials": "ahShoootwtiPd??mo???t??hhcyahhabot?ta?strosrwa",
+      "coordinates_outside_line": 9,
+      "cidv0": false,
+      "reverse_order_is_cidv0": false
+    }
+  },
+  "february_medium_displayed_coordinates": {
+    "initials": "QmddMfUi8ATnKtwmJGWa?ttw?i??7o?mWt?owVo3iQ7WCV",
+    "coordinates_outside_line": 6,
+    "cidv0": false,
+    "reverse_order_is_cidv0": false,
+    "different_pairs": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "same_initials": 18,
+    "middle_pairs_found_elsewhere_in_primary": [
+      17,
+      29,
+      38
+    ],
+    "middle_columns_differ_from_primary": 25,
+    "nonblank_rows": {
+      "unshifted_middle_outside_rows_or_columns": 6,
+      "unshifted_exact_middle_words": 0,
+      "best_exact_middle_words_under_any_constant_row_offset": 1,
+      "maximizing_offsets": [
+        -385,
+        -353,
+        12,
+        69,
+        180,
+        697,
+        919,
+        939
+      ]
+    },
+    "raw_rows": {
+      "unshifted_middle_outside_rows_or_columns": 12,
+      "unshifted_exact_middle_words": 0,
+      "best_exact_middle_words_under_any_constant_row_offset": 1,
+      "maximizing_offsets": [
+        -287,
+        -217,
+        39,
+        190,
+        405,
+        993,
+        1264,
+        1317
+      ]
+    },
+    "best_exact_coordinate_overlap_under_cyclic_rotation": 1,
+    "source": "https://medium.com/@xubutrad/va-gru-chefhvg-bs-gehgu-610efb781ca5"
+  }
+}

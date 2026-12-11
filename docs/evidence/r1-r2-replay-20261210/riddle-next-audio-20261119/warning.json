@@ -1,0 +1,20 @@
+{
+  "original_tablet_hash": "889253e7fa85f5e5fd05622b8a105fd61acf83bdfdae3e600bdfedd173b2da41",
+  "parenthesis": "beware for the 12th is a Herring of the color Red",
+  "inside_words_ordinal_counts_as_one": 11,
+  "first_word_after_close": "they",
+  "capital_word_positions": [
+    {
+      "position": 7,
+      "word": "Herring"
+    },
+    {
+      "position": 11,
+      "word": "Red"
+    }
+  ],
+  "capital_words_forward": "Herring Red",
+  "capital_words_backwards": "Red Herring",
+  "all_words_backwards": "Red color the of Herring a is 12th the for beware",
+  "capitalization_rule_explicit_in_verse": false
+}

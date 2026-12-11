@@ -1,0 +1,29 @@
+{
+  "track": "La musica a Milano al tempo di Leonardo da Vinci -  La figurazione delle cose invisibili (1452 - 1519)/14. Leonardo da Vinci  -  Tre rebus musicali.flac",
+  "decoded_sample_frames": 5962320,
+  "radius_frames": 2940,
+  "offsets_tested": 5881,
+  "offset_definition": "Positive shifts the beginning and end of the track later into the contiguous 13/14/15 files.",
+  "cd_database_crc32": "495bccac",
+  "accuraterip_expected": "64505dc5",
+  "zero_offset": {
+    "offset_frames": 0,
+    "crc32": "60770ee0",
+    "accuraterip_v1": "ad7e7f77",
+    "accuraterip_v2": "fa2e01d0"
+  },
+  "matches": [
+    {
+      "offset_frames": 1304,
+      "crc32": "495bccac",
+      "accuraterip_v1": "73c7f387",
+      "accuraterip_v2": "bdefb519"
+    }
+  ],
+  "scope": "Full internal track raw IEEE CRC32 and AccurateRip v1 at every offset. ARv2 at offset zero and any qualifying CRC/v1 hits only.",
+  "adjacent_compressed_sha1": {
+    "13": "d9508df68c7ed9e78e301f425388a944445a29a3",
+    "14": "b7846780490a9014c44afce49776366e154d02d8",
+    "15": "b8470912f33016f689bda70ed6f50d2ff3e9b1c0"
+  }
+}

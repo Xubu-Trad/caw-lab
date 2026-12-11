@@ -1,0 +1,142 @@
+{
+  "sample_sha256": "9a50dfecbbe8612b6470f804e6a752d2d98ad43c2daae126fd80fc4bf094086d",
+  "r2_sha256": "2a77d034354b3ee698dd0266f93dfd5627e033cb8f79ec891498b80b7eab0e52",
+  "poem_sha256": "c1dfa2443b0a167034ae06ea67bcac44f1c3714d54a8c671d971b9613f5de19a",
+  "language_vocabulary_size": 171,
+  "fixture_controls_passed": 16,
+  "phases_per_lane": 8,
+  "results": [
+    {
+      "direction": "forward",
+      "lane": "L",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "forward",
+      "lane": "R",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "forward",
+      "lane": "LR",
+      "bits": 12982232,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "forward",
+      "lane": "RL",
+      "bits": 12982232,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "forward",
+      "lane": "different_bit",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "forward",
+      "lane": "left_bit_in_unequal_pairs",
+      "bits": 3243009,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "L",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "R",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "LR",
+      "bits": 12982232,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "RL",
+      "bits": 12982232,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "different_bit",
+      "bits": 6491116,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    },
+    {
+      "direction": "backward",
+      "lane": "left_bit_in_unequal_pairs",
+      "bits": 3243009,
+      "hits": {
+        "cid": 0,
+        "coordinates": 0,
+        "prose": 0
+      },
+      "examples": []
+    }
+  ]
+}

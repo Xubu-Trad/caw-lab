@@ -1,0 +1,99 @@
+{
+  "duration_s": 135.23158333333333,
+  "aligned_cd_interval_s": [
+    0.012,
+    135.212
+  ],
+  "observed": {
+    "best": {
+      "4": {
+        "start_s": 48.686583,
+        "channel": "side",
+        "band_hz": [
+          150,
+          500
+        ],
+        "signed_r": -0.155765
+      },
+      "8": {
+        "start_s": 66.575,
+        "channel": "side",
+        "band_hz": [
+          150,
+          500
+        ],
+        "signed_r": 0.155235
+      },
+      "16": {
+        "start_s": 52.15,
+        "channel": "side",
+        "band_hz": [
+          500,
+          1000
+        ],
+        "signed_r": 0.136112
+      },
+      "32": {
+        "start_s": 78.76,
+        "channel": "side",
+        "band_hz": [
+          1000,
+          2000
+        ],
+        "signed_r": -0.119615
+      }
+    },
+    "shuffles_equal_or_better": 78,
+    "shuffles": 199,
+    "peak": 0.1557648685585604,
+    "null_median": 0.153020419247356,
+    "null_95": 0.16703685407596897
+  },
+  "injection_start_s": 87.315,
+  "injected_peak_dbfs": -70,
+  "control": {
+    "best": {
+      "4": {
+        "start_s": 48.686583,
+        "channel": "side",
+        "band_hz": [
+          150,
+          500
+        ],
+        "signed_r": -0.155765
+      },
+      "8": {
+        "start_s": 87.315,
+        "channel": "mid",
+        "band_hz": [
+          2000,
+          4000
+        ],
+        "signed_r": 0.261777
+      },
+      "16": {
+        "start_s": 52.15,
+        "channel": "side",
+        "band_hz": [
+          500,
+          1000
+        ],
+        "signed_r": 0.136112
+      },
+      "32": {
+        "start_s": 78.76,
+        "channel": "side",
+        "band_hz": [
+          1000,
+          2000
+        ],
+        "signed_r": -0.119615
+      }
+    },
+    "shuffles_equal_or_better": 0,
+    "shuffles": 199,
+    "peak": 0.2617765974755025,
+    "null_median": 0.1530204184521927,
+    "null_95": 0.16703685405151414
+  }
+}

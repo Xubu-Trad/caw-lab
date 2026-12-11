@@ -1,0 +1,206 @@
+{
+  "source_url": "https://archive.org/download/reservierte-musik-2004/La%20musica%20a%20Milano%20al%20tempo%20di%20Leonardo%20da%20Vinci%20-%20%20La%20figurazione%20delle%20cose%20invisibili%20%281452%20-%201519%29/14.%20Leonardo%20da%20Vinci%20%20-%20%20Tre%20rebus%20musicali.flac",
+  "source_deposit_utc": "2026-08-25 (post-R1)",
+  "flac_sha256": "a1224d602a8ba4a3fa9f89acf6dc0d8420eb2fb90951492dbfebdb588fca2125",
+  "flac_md5": "5e3d13dbdaf4dd4c2ca199a2ab049e91",
+  "flac_blocks": [
+    {
+      "type": 0,
+      "bytes": 34,
+      "rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "frames": 5962320,
+      "pcm_md5": "00000000000000000000000000000000"
+    },
+    {
+      "type": 3,
+      "bytes": 252
+    },
+    {
+      "type": 4,
+      "bytes": 557
+    },
+    {
+      "type": 6,
+      "bytes": 49014
+    },
+    {
+      "type": 1,
+      "bytes": 10236
+    }
+  ],
+  "ordinary_tags": {
+    "streams": [
+      {},
+      {
+        "tags": {
+          "comment": "Cover (front)"
+        }
+      }
+    ],
+    "format": {
+      "tags": {
+        "title": "Leonardo da Vinci : Tre rebus musicali",
+        "album": "La musica a Milano al tempo di Leonardo da Vinci: La figurazione delle cose invisibili (1452 - 1519)",
+        "album_artist": "Massimo Lonardi",
+        "artist": "Massimo Lonardi",
+        "track": "14",
+        "disc": "1",
+        "totaltracks": "27",
+        "totaldiscs": "1",
+        "date": "2007-08-02",
+        "copyright": "2004 La Bottega Discantica 2004 La Bottega Discantica",
+        "Rating": "Clean",
+        "genre": "Classique",
+        "isrc": "ITK391010314",
+        "UPC": "8015203101036",
+        "Label": "La Bottega Discantica",
+        "Composer": "Leonardo da Vinci",
+        "Writer": "Leonardo da Vinci"
+      }
+    }
+  },
+  "native_pcm_md5": "62d85d2fab3525b23f36984f41914fbf",
+  "native_pcm_crc32": "60770ee0",
+  "accuraterip_v1_internal_track": "ad7e7f77",
+  "alternate_libsndfile_frames": 5962320,
+  "alternate_libsndfile_s16le_sha256": "7a5595b42acadb68ce3cdc947bad75cf682486a5981de4456c2d1a832fda1e63",
+  "r1_sha256": "57674107710cdac58fe68b30cb3c05e3334ece55bc0d71deba84ccd2a8fb3575",
+  "lossless_decoded_pcm_sha256": "7a5595b42acadb68ce3cdc947bad75cf682486a5981de4456c2d1a832fda1e63",
+  "file_label_offsets": {
+    "hoof dovoi": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    },
+    "RYO OS 0.43": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    }
+  },
+  "metadata_block_label_offsets": {
+    "hoof dovoi": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    },
+    "RYO OS 0.43": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    }
+  },
+  "native_pcm_label_offsets": {
+    "hoof dovoi": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    },
+    "RYO OS 0.43": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    }
+  },
+  "r1_tail_control_label_offsets": {
+    "hoof dovoi": {
+      "ascii": [
+        182,
+        489
+      ],
+      "utf-16le": [],
+      "utf-16be": []
+    },
+    "RYO OS 0.43": {
+      "ascii": [
+        202,
+        455
+      ],
+      "utf-16le": [],
+      "utf-16be": []
+    }
+  },
+  "source_ending": {
+    "frames": 5962320,
+    "duration_seconds": 135.2,
+    "final_500_bytes_sha256": "3fd91ada7c3039f739494ae910255e4ab4b508d4885ccfe60173a8e06e551453",
+    "final_500_bytes_nonzero": 365,
+    "peak_abs_native_s16_last_125_frames": 14,
+    "trailing_fully_zero_frames": 0
+  },
+  "r1_ending": {
+    "frames": 6491116,
+    "duration_seconds": 135.23158333333333,
+    "final_500_bytes_sha256": "bdae1720729520529d098b2ee8d7e504b9e1e69350b2c70f4fb87d38e207c2e4",
+    "final_500_bytes_nonzero": 400,
+    "peak_abs_native_s16_last_125_frames": 31337,
+    "trailing_fully_zero_frames": 0
+  },
+  "waveform_alignment": [
+    {
+      "source_seconds": 2,
+      "r1_minus_source_seconds": 0.01200000000000001,
+      "correlation": 0.9997028,
+      "reversed_control": -0.3346827
+    },
+    {
+      "source_seconds": 14,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9987126,
+      "reversed_control": 0.1889745
+    },
+    {
+      "source_seconds": 28,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9994913,
+      "reversed_control": 0.2192823
+    },
+    {
+      "source_seconds": 42,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9996285,
+      "reversed_control": 0.2193494
+    },
+    {
+      "source_seconds": 56,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9994694,
+      "reversed_control": 0.2036115
+    },
+    {
+      "source_seconds": 70,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9996575,
+      "reversed_control": -0.2476834
+    },
+    {
+      "source_seconds": 84,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9992759,
+      "reversed_control": -0.2106765
+    },
+    {
+      "source_seconds": 98,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9995252,
+      "reversed_control": 0.2585758
+    },
+    {
+      "source_seconds": 112,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.9995073,
+      "reversed_control": 0.258619
+    },
+    {
+      "source_seconds": 123,
+      "r1_minus_source_seconds": 0.012000000000000455,
+      "correlation": 0.999468,
+      "reversed_control": -0.210597
+    }
+  ],
+  "r1_payload_start_seconds": 135.22897916666668,
+  "median_r1_minus_source_seconds": 0.012000000000000455,
+  "source_endpoint_mapped_to_r1_seconds": 135.212
+}

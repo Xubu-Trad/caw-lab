@@ -1,0 +1,73 @@
+{
+  "source_track_crc32": "60770ee0",
+  "matched_cd_crc32": "495bccac",
+  "shift_stereo_frames": 1304,
+  "ms_shift": 29.569160997732425,
+  "total_frames": 5962320,
+  "disc_aligned_pcm_sha256": "f4b6bdddb0bb2fab373146fe9fe0563aa686e24cd9675a25223e9e3c9a0adcd0",
+  "disc_aligned_label_offsets": {
+    "hoof dovoi": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    },
+    "RYO OS 0.43": {
+      "ascii": [],
+      "utf-16le": [],
+      "utf-16be": []
+    }
+  },
+  "disc_ending": {
+    "frames": 5962320,
+    "duration_seconds": 135.2,
+    "final_500_bytes_sha256": "373cb8936115f587ff928aa71fde5d184c7d1e342ae7a5333127bd542bd3948f",
+    "final_500_bytes_nonzero": 361,
+    "peak_abs_native_s16_last_125_frames": 17,
+    "trailing_fully_zero_frames": 0
+  },
+  "r1_ending": {
+    "frames": 6491116,
+    "duration_seconds": 135.23158333333333,
+    "final_500_bytes_sha256": "bdae1720729520529d098b2ee8d7e504b9e1e69350b2c70f4fb87d38e207c2e4",
+    "final_500_bytes_nonzero": 400,
+    "peak_abs_native_s16_last_125_frames": 31337,
+    "trailing_fully_zero_frames": 0
+  },
+  "median_r1_minus_cd_seconds": 0.041569160997732876,
+  "projected_cd_interval_0based_frames": [
+    5961765,
+    5961880
+  ],
+  "projected_cd_interval_peak_abs_s16": 20,
+  "projected_offset_uncertainty": "Projection uses the ten musical windows; near-silent windows may not uniquely align.",
+  "projected_last_cd_frame_time_on_r1": 135.24156916099773,
+  "reference_payload_start": 135.22897916666668,
+  "late_window_matches": [
+    {
+      "cd_seconds": 125,
+      "r1_minus_cd_seconds": 0.0415625,
+      "correlation": 0.9987936107827404
+    },
+    {
+      "cd_seconds": 129,
+      "r1_minus_cd_seconds": 0.041354166666666664,
+      "correlation": 0.9887312725649999
+    },
+    {
+      "cd_seconds": 131,
+      "r1_minus_cd_seconds": 0.041625,
+      "correlation": 0.9520142712705099
+    },
+    {
+      "cd_seconds": 133,
+      "r1_minus_cd_seconds": 0.041625,
+      "correlation": 0.44790449635262286
+    },
+    {
+      "cd_seconds": 134,
+      "r1_minus_cd_seconds": 0.041625,
+      "correlation": 0.44391157340021553
+    }
+  ],
+  "limits": "Track verification is a 32-bit error-detection match across full native samples. It authenticates no file tags or individual copy date."
+}

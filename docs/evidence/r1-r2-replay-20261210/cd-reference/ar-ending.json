@@ -1,0 +1,37 @@
+{
+  "target_sector450": "6c0f48f9",
+  "target_full": "64505dc5",
+  "radius_frames": 29400,
+  "window_candidates": [
+    1236
+  ],
+  "full_checks": [
+    {
+      "offset_frames": 1236,
+      "v1": "1a104cff",
+      "v2": "64505dc5",
+      "full_ar_match": true,
+      "pcm_sha256": "65ba6e8571f66b64e9db1832fa4f2c91e0c8d2c4ff366b94b63847b6ed920a55",
+      "label_offsets": {
+        "hoof dovoi": {
+          "ascii": [],
+          "utf-16le": [],
+          "utf-16be": []
+        },
+        "RYO OS 0.43": {
+          "ascii": [],
+          "utf-16le": [],
+          "utf-16be": []
+        }
+      },
+      "ending": {
+        "frames": 5962320,
+        "duration_seconds": 135.2,
+        "final_500_bytes_sha256": "2a69a1dedeb4083f60a6e926d5ac2e6420215289e7f8902523f12dd548b4618a",
+        "final_500_bytes_nonzero": 358,
+        "peak_abs_native_s16_last_125_frames": 17,
+        "trailing_fully_zero_frames": 0
+      }
+    }
+  ]
+}

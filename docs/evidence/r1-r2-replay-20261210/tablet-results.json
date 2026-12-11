@@ -1,0 +1,740 @@
+{
+  "tablet_variants": {
+    "889253e7fa85f5e5fd05622b8a105fd61acf83bdfdae3e600bdfedd173b2da41": [
+      "Proposalforadecentralizedcoupfortehpplbytehppl (3).png",
+      "Proposalforadecentralizedcoupfortehpplbytehppl.png"
+    ]
+  },
+  "plate_sha256": "cb832039260309924a5dcbf039c4b5143607cdfa3f5d657c328372484a90137c",
+  "local_control": {
+    "source": "Proposalforadecentralizedcoupfortehpplbytehppl (4).psd",
+    "offset": 3015774,
+    "bytes": 153378
+  },
+  "plate_publication": "https://www.gutenberg.org/files/11000/11000-h/11000-h.htm",
+  "plate_record": "https://cdli.earth/artifacts/273176",
+  "plate_image": "https://raw.githubusercontent.com/GITenberg/An-Old-Babylonian-Version-of-the-Gilgamesh-Epic_11000/5b22b9b87ba0cf6b97021db247987487d0bf27f1/11000-h/images/frontispiece.jpg",
+  "png": {
+    "validated_preceding_chunks": 70,
+    "chunks": {
+      "IHDR": 1,
+      "zTXt": 1,
+      "iCCP": 1,
+      "iTXt": 1,
+      "bKGD": 1,
+      "pHYs": 1,
+      "tIME": 1,
+      "IDAT": 63,
+      "IEND": 1
+    },
+    "iend_chunk_offset": 535563,
+    "observed_crc": "ae426035",
+    "correct_crc": "ae426082",
+    "hex_insert_offset": 535574,
+    "hex_text_bytes": 818,
+    "restored_crc_byte_offset": 536392,
+    "bytes_after_displaced_crc": "0d0a0d0a",
+    "poem_sha256": "c1dfa2443b0a167034ae06ea67bcac44f1c3714d54a8c671d971b9613f5de19a",
+    "poem_bytes": 273,
+    "poem_exact": "The archievest speaks truest of the orginal 11, but not the 12th\nin the broken hall of mirrors, he searches for his primal reflection. \nis the secret in the song or between the melody,  only the kings lover has the ears to hear\neven then, sometimes he must walk backwards. "
+  },
+  "alpha": [
+    255
+  ],
+  "coordinates": {
+    "info": "Red, green, blue low bits in row-major order. Pack MSB first and read up to first NUL.",
+    "bytes": 290,
+    "sha256": "cd8b7360f4363064f6c0719d1658e859b546dc5d95a10aa026a68b268ed53998",
+    "values": [
+      [
+        173,
+        21
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        144,
+        20
+      ],
+      [
+        227,
+        11
+      ],
+      [
+        99,
+        7
+      ],
+      [
+        91,
+        2
+      ],
+      [
+        91,
+        14
+      ],
+      [
+        121,
+        12
+      ],
+      [
+        707,
+        16
+      ],
+      [
+        710,
+        1
+      ],
+      [
+        55,
+        3
+      ],
+      [
+        110,
+        13
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        50,
+        23
+      ],
+      [
+        248,
+        2
+      ],
+      [
+        396,
+        7
+      ],
+      [
+        406,
+        22
+      ],
+      [
+        519,
+        12
+      ],
+      [
+        637,
+        6
+      ],
+      [
+        695,
+        6
+      ],
+      [
+        627,
+        1
+      ],
+      [
+        578,
+        14
+      ],
+      [
+        360,
+        9
+      ],
+      [
+        210,
+        11
+      ],
+      [
+        240,
+        1
+      ],
+      [
+        469,
+        3
+      ],
+      [
+        556,
+        3
+      ],
+      [
+        379,
+        12
+      ],
+      [
+        268,
+        2
+      ],
+      [
+        520,
+        13
+      ],
+      [
+        379,
+        12
+      ],
+      [
+        196,
+        3
+      ],
+      [
+        1145,
+        7
+      ],
+      [
+        1076,
+        7
+      ],
+      [
+        991,
+        12
+      ],
+      [
+        869,
+        4
+      ],
+      [
+        870,
+        6
+      ],
+      [
+        137,
+        19
+      ],
+      [
+        733,
+        7
+      ],
+      [
+        790,
+        15
+      ],
+      [
+        351,
+        8
+      ],
+      [
+        445,
+        5
+      ],
+      [
+        896,
+        1
+      ],
+      [
+        933,
+        1
+      ],
+      [
+        1112,
+        2
+      ],
+      [
+        379,
+        12
+      ]
+    ],
+    "duplicate_379_12_positions_one_based": [
+      28,
+      31,
+      46
+    ]
+  },
+  "image_comparison": {
+    "baseline": "Clear each RGB sample low bit in the plate and insert coordinate bytes plus the first NUL.",
+    "overlay_boxes": {
+      "detached_mark": {
+        "x_y_right_bottom_exclusive": [
+          180,
+          92,
+          193,
+          99
+        ],
+        "changed_pixels": 54
+      },
+      "caption": {
+        "x_y_right_bottom_exclusive": [
+          300,
+          668,
+          416,
+          737
+        ],
+        "changed_pixels": 2516
+      }
+    },
+    "outside_changed_pixels": 0,
+    "strong_changes_abs_difference_gt_one": 2456
+  },
+  "embedded_thumbnail": {
+    "sha256": "d01b9f33ccbfbee1851c3c771df07536238340841a8d31feb913cfcadfac88d1",
+    "dimensions": [
+      211,
+      256
+    ],
+    "bytes": 16948,
+    "selection": "minimum absolute error outside caption and detached mark",
+    "selected": "HAMMING",
+    "caption_test_pixels": 1536,
+    "errors": {
+      "NEAREST": {
+        "actual": 12415,
+        "blank": 12112,
+        "calibration_error": 838858,
+        "horizontal_flip": 12711,
+        "vertical_flip": 13393,
+        "right_12": 13198,
+        "down_10": 12813
+      },
+      "BOX": {
+        "actual": 4651,
+        "blank": 5620,
+        "calibration_error": 443567,
+        "horizontal_flip": 5146,
+        "vertical_flip": 5485,
+        "right_12": 5691,
+        "down_10": 5172
+      },
+      "BILINEAR": {
+        "actual": 4467,
+        "blank": 5737,
+        "calibration_error": 421210,
+        "horizontal_flip": 5138,
+        "vertical_flip": 4826,
+        "right_12": 5010,
+        "down_10": 4832
+      },
+      "HAMMING": {
+        "actual": 4193,
+        "blank": 5175,
+        "calibration_error": 370590,
+        "horizontal_flip": 5029,
+        "vertical_flip": 4681,
+        "right_12": 5068,
+        "down_10": 4534
+      },
+      "BICUBIC": {
+        "actual": 4214,
+        "blank": 5064,
+        "calibration_error": 397881,
+        "horizontal_flip": 5042,
+        "vertical_flip": 4920,
+        "right_12": 4987,
+        "down_10": 4706
+      },
+      "LANCZOS": {
+        "actual": 4558,
+        "blank": 5308,
+        "calibration_error": 459825,
+        "horizontal_flip": 5470,
+        "vertical_flip": 5033,
+        "right_12": 5329,
+        "down_10": 5072
+      }
+    }
+  },
+  "book_comparisons": {
+    "The Epic Of Gilgamesh kacho 2.txt": {
+      "sha256": "5caa2803216b507ee8986ff288cd30399e9716aaf1fe84819c8277aa51beb59b",
+      "bytes": 110829,
+      "nonblank_lines": 1196,
+      "unshifted": {
+        "output": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+        "matching_positions": 46,
+        "in_range": 46,
+        "number_word_selections": [
+          [
+            9,
+            "eight"
+          ],
+          [
+            17,
+            "eight"
+          ],
+          [
+            29,
+            "six"
+          ],
+          [
+            33,
+            "four"
+          ],
+          [
+            37,
+            "six"
+          ],
+          [
+            40,
+            "three"
+          ],
+          [
+            43,
+            "seven"
+          ]
+        ]
+      }
+    },
+    "The Epic Of Gilgamesh kacho 3.txt": {
+      "sha256": "d822674e8442289ebed0b7f5ebb4d7c36756245c7652f08ecec2812e51ea103e",
+      "bytes": 110680,
+      "nonblank_lines": 1190,
+      "unshifted": {
+        "output": "?cd?hnhtlagw??dh?b?hTstw7ga?ot?nmwtomitibTcWT?",
+        "matching_positions": 3,
+        "in_range": 37,
+        "number_word_selections": []
+      },
+      "missing_first_nonblank_lines": [
+        "The Epic Of Gilgamesh",
+        "THE EPIC OF GILGAMESH",
+        "N. K. Sanders",
+        "Assyrian International News Agency",
+        "Books Online",
+        "www.aina.org"
+      ],
+      "corrected": {
+        "output": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+        "matching_positions": 46,
+        "in_range": 46,
+        "number_word_selections": [
+          [
+            9,
+            "eight"
+          ],
+          [
+            17,
+            "eight"
+          ],
+          [
+            29,
+            "six"
+          ],
+          [
+            33,
+            "four"
+          ],
+          [
+            37,
+            "six"
+          ],
+          [
+            40,
+            "three"
+          ],
+          [
+            43,
+            "seven"
+          ]
+        ]
+      }
+    },
+    "The Epic Of Gilgamesh kacho builders.txt": {
+      "sha256": "9ea58b18575a0d30b052ecdda55c98c1fcf5e576a591dc6c4fe392b9beee7777",
+      "bytes": 109182,
+      "nonblank_lines": 1196,
+      "unshifted": {
+        "output": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+        "matching_positions": 46,
+        "in_range": 46,
+        "number_word_selections": [
+          [
+            9,
+            "eight"
+          ],
+          [
+            17,
+            "eight"
+          ],
+          [
+            29,
+            "six"
+          ],
+          [
+            33,
+            "four"
+          ],
+          [
+            37,
+            "six"
+          ],
+          [
+            40,
+            "three"
+          ],
+          [
+            43,
+            "seven"
+          ]
+        ]
+      }
+    },
+    "The Epic Of Gilgamesh.txt": {
+      "sha256": "9ea58b18575a0d30b052ecdda55c98c1fcf5e576a591dc6c4fe392b9beee7777",
+      "bytes": 109182,
+      "nonblank_lines": 1196,
+      "unshifted": {
+        "output": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+        "matching_positions": 46,
+        "in_range": 46,
+        "number_word_selections": [
+          [
+            9,
+            "eight"
+          ],
+          [
+            17,
+            "eight"
+          ],
+          [
+            29,
+            "six"
+          ],
+          [
+            33,
+            "four"
+          ],
+          [
+            37,
+            "six"
+          ],
+          [
+            40,
+            "three"
+          ],
+          [
+            43,
+            "seven"
+          ]
+        ]
+      }
+    }
+  },
+  "psd_comparisons": {
+    "0d380e300d4b1c3644809daf672d6b8aac11e2e874f19568f8102a6f80312bd1": {
+      "files": [
+        "Proposalforadecentralizedcoupfortehpplbytehppl (2).psd",
+        "Proposalforadecentralizedcoupfortehpplbytehppl (3).psd",
+        "Proposalforadecentralizedcoupfortehpplbytehppl (5).psd",
+        "Proposalforadecentralizedcoupfortehpplbytehppl (6).psd",
+        "Proposalforadecentralizedcoupfortehpplbytehppl.psd~"
+      ],
+      "layers": [
+        {
+          "name": "Capa 1",
+          "blend": "norm",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lnsr",
+            "lyid",
+            "clbl",
+            "infx",
+            "knko",
+            "lspf",
+            "lclr",
+            "shmd",
+            "fxrp"
+          ]
+        },
+        {
+          "name": "entire-yale-tablet-epic-of-gilgamesh",
+          "blend": "fdiv",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lnsr",
+            "lyid",
+            "clbl",
+            "infx",
+            "knko",
+            "lspf",
+            "lclr",
+            "shmd",
+            "PlLd",
+            "SoLd",
+            "fxrp"
+          ]
+        }
+      ],
+      "complete_control_jpeg_offset": -1
+    },
+    "0c561074358e99c7277ce4c5aaf38144c23d47fcd5347f309952a883340902f8": {
+      "files": [
+        "Proposalforadecentralizedcoupfortehpplbytehppl (4).psd"
+      ],
+      "layers": [
+        {
+          "name": "Layer 0",
+          "blend": "norm",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lnsr",
+            "lyid",
+            "clbl",
+            "infx",
+            "knko",
+            "lspf",
+            "lclr",
+            "shmd",
+            "fxrp"
+          ]
+        },
+        {
+          "name": "frontispiece",
+          "blend": "diff",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lnsr",
+            "lyid",
+            "clbl",
+            "infx",
+            "knko",
+            "lspf",
+            "lclr",
+            "shmd",
+            "PlLd",
+            "SoLd",
+            "fxrp"
+          ]
+        }
+      ],
+      "complete_control_jpeg_offset": 3015774
+    },
+    "f1dab9e7a1c197e499c3dfb74c33c778faad0491366355f594d5d434a798918f": {
+      "files": [
+        "Proposalforadecentralizedcoupfortehpplbytehppl melody maybe.psd"
+      ],
+      "layers": [
+        {
+          "name": "Capa 1",
+          "blend": "norm",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lclr"
+          ]
+        },
+        {
+          "name": "entire-yale-tablet-epic-of-gilgamesh",
+          "blend": "fdiv",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lclr"
+          ]
+        }
+      ],
+      "complete_control_jpeg_offset": -1
+    },
+    "98b00de95d8f186783d06f26e0f594980c794264ea7b54cfce296becdf46c187": {
+      "files": [
+        "Proposalforadecentralizedcoupfortehpplbytehppl.psd"
+      ],
+      "layers": [
+        {
+          "name": "Capa 1",
+          "blend": "norm",
+          "hidden": false,
+          "top_left_bottom_right": [
+            -54,
+            -272,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lclr"
+          ]
+        },
+        {
+          "name": "entire-yale-tablet-epic-of-gilgamesh",
+          "blend": "fdiv",
+          "hidden": false,
+          "top_left_bottom_right": [
+            0,
+            0,
+            776,
+            640
+          ],
+          "editable_text_tag": false,
+          "additional_info_tags": [
+            "luni",
+            "lclr"
+          ]
+        }
+      ],
+      "complete_control_jpeg_offset": -1
+    }
+  },
+  "strip_files": {
+    "10b90d05d9b99b7bf3203bef3f30d35374de9223356853103db20ccb65738736": [
+      "Sin ti\u0301tulo-1.png",
+      "fc4.png"
+    ]
+  },
+  "strip_alignment": {
+    "dimensions": [
+      5555,
+      8
+    ],
+    "equal_rows": 8,
+    "run_count": 442,
+    "cell_count": 800,
+    "pitch_pixels": 6.94375,
+    "max_edge_error_in_cells": 0.08730873087313284,
+    "cell_sha256_as_packed_bits": "00cfcd45d414112b864c60fc223b31b9f1239f19196d80b1d3e247d165a821bb",
+    "sequence_segments": [
+      "original R parity pixels [0,640)",
+      "12 white",
+      "original R parity pixels [640,781)",
+      "7 white"
+    ],
+    "disagreements": 0,
+    "first_640_disagreements_RGB": [
+      0,
+      314,
+      379
+    ]
+  }
+}

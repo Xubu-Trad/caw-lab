@@ -1,0 +1,311 @@
+{
+  "fit_model_count": 1098,
+  "top_training": [
+    [
+      0.992187,
+      "DejaVuSans.ttf",
+      8,
+      0
+    ],
+    [
+      0.854993,
+      "verdana.ttf",
+      8,
+      0
+    ],
+    [
+      0.854993,
+      "REFSAN.TTF",
+      8,
+      0
+    ],
+    [
+      0.778235,
+      "LBRITED.TTF",
+      8,
+      0
+    ],
+    [
+      0.774922,
+      "ROCK.TTF",
+      9,
+      0
+    ],
+    [
+      0.772236,
+      "BELL.TTF",
+      10,
+      0
+    ],
+    [
+      0.766733,
+      "LFAX.TTF",
+      8,
+      0
+    ],
+    [
+      0.766409,
+      "verdanai.ttf",
+      8,
+      0
+    ],
+    [
+      0.761835,
+      "ERASDEMI.TTF",
+      9,
+      0
+    ],
+    [
+      0.760652,
+      "BRITANIC.TTF",
+      9,
+      0
+    ],
+    [
+      0.754007,
+      "LBRITEDI.TTF",
+      8,
+      0
+    ],
+    [
+      0.751697,
+      "ROCKBI.TTF",
+      9,
+      0
+    ]
+  ],
+  "empirical": {
+    "line2_the_dot_product_norm": {
+      "line4_start": 0.99567,
+      "line4_end": 0.99307,
+      "line5": 0.99051,
+      "line6": 0.98722
+    },
+    "line6_blank_columns_after_the": {
+      "393": 0,
+      "394": 0,
+      "395": 0
+    },
+    "line6_pixels_right_of_his_until_30_columns_past_right_edge_of_caption": 0,
+    "line7_width": 63,
+    "line7_right_of_measured_last_letter": 0,
+    "max_nonempty_caption_x": 415
+  },
+  "comparisons": [
+    {
+      "model": [
+        "DejaVuSans.ttf",
+        8,
+        0
+      ],
+      "font_sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+      "scores": {
+        "2": {
+          "of 11 tablets Resting in the": 0.99219,
+          "of 12 tablets Resting in the": 0.98102,
+          "of 11 tablets resting in the": 0.75216,
+          "of 11 tablets Resting in one": 0.94185
+        },
+        "4": {
+          "the 12th is a Herring of the": 0.98568,
+          "the 12th is a Herring of one": 0.92986,
+          "the 12th in a Herring of the": 0.85616,
+          "the 12th is a Herring of teh": 0.95176
+        },
+        "5": {
+          "color Red! they tell the story": 0.98499,
+          "color Red, they tell the story": 0.98198,
+          "color Red. they tell the story": 0.98284,
+          "color Red they tell the story": 0.6403,
+          "cold. Real they tell the story": 0.88148
+        },
+        "6": {
+          "of a song that only the his": 0.99176,
+          "of a song that only the, his": 0.92788,
+          "of a song that only his": 0.8698,
+          "of a song that only the his true": 0.9139
+        },
+        "7": {
+          "lover may hear.": 0.98746,
+          "lover may hear": 0.98982,
+          "lover may hear,": 0.98482,
+          "lover may hear!": 0.96801,
+          "lover may bear.": 0.97796,
+          "true lover may hear.": 0.53265
+        }
+      }
+    },
+    {
+      "model": [
+        "verdana.ttf",
+        8,
+        0
+      ],
+      "font_sha256": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105",
+      "scores": {
+        "2": {
+          "of 11 tablets Resting in the": 0.85499,
+          "of 12 tablets Resting in the": 0.84853,
+          "of 11 tablets resting in the": 0.68639,
+          "of 11 tablets Resting in one": 0.82721
+        },
+        "4": {
+          "the 12th is a Herring of the": 0.85853,
+          "the 12th is a Herring of one": 0.82669,
+          "the 12th in a Herring of the": 0.75419,
+          "the 12th is a Herring of teh": 0.83171
+        },
+        "5": {
+          "color Red! they tell the story": 0.85738,
+          "color Red, they tell the story": 0.85302,
+          "color Red. they tell the story": 0.85462,
+          "color Red they tell the story": 0.60226,
+          "cold. Real they tell the story": 0.7847
+        },
+        "6": {
+          "of a song that only the his": 0.86101,
+          "of a song that only the, his": 0.81099,
+          "of a song that only his": 0.76677,
+          "of a song that only the his true": 0.79599
+        },
+        "7": {
+          "lover may hear.": 0.86702,
+          "lover may hear": 0.87508,
+          "lover may hear,": 0.86466,
+          "lover may hear!": 0.85015,
+          "lover may bear.": 0.85898,
+          "true lover may hear.": 0.49896
+        }
+      }
+    },
+    {
+      "model": [
+        "REFSAN.TTF",
+        8,
+        0
+      ],
+      "font_sha256": "26d345f357d8213475eff6459ccf2dbc9d707e2f8c0445540f3bb183f717c0f0",
+      "scores": {
+        "2": {
+          "of 11 tablets Resting in the": 0.85499,
+          "of 12 tablets Resting in the": 0.84853,
+          "of 11 tablets resting in the": 0.68639,
+          "of 11 tablets Resting in one": 0.82721
+        },
+        "4": {
+          "the 12th is a Herring of the": 0.85853,
+          "the 12th is a Herring of one": 0.82669,
+          "the 12th in a Herring of the": 0.75419,
+          "the 12th is a Herring of teh": 0.83171
+        },
+        "5": {
+          "color Red! they tell the story": 0.85738,
+          "color Red, they tell the story": 0.85302,
+          "color Red. they tell the story": 0.85462,
+          "color Red they tell the story": 0.60226,
+          "cold. Real they tell the story": 0.7847
+        },
+        "6": {
+          "of a song that only the his": 0.86101,
+          "of a song that only the, his": 0.81099,
+          "of a song that only his": 0.76677,
+          "of a song that only the his true": 0.79599
+        },
+        "7": {
+          "lover may hear.": 0.86702,
+          "lover may hear": 0.87508,
+          "lover may hear,": 0.86466,
+          "lover may hear!": 0.85015,
+          "lover may bear.": 0.85898,
+          "true lover may hear.": 0.49896
+        }
+      }
+    },
+    {
+      "model": [
+        "LBRITED.TTF",
+        8,
+        0
+      ],
+      "font_sha256": "8012eb0ec90ab1b7a40eec8987927d5764055e332bdb19ab5eeb3c1cf67987c8",
+      "scores": {
+        "2": {
+          "of 11 tablets Resting in the": 0.77824,
+          "of 12 tablets Resting in the": 0.76626,
+          "of 11 tablets resting in the": 0.77769,
+          "of 11 tablets Resting in one": 0.77143
+        },
+        "4": {
+          "the 12th is a Herring of the": 0.69643,
+          "the 12th is a Herring of one": 0.70152,
+          "the 12th in a Herring of the": 0.63037,
+          "the 12th is a Herring of teh": 0.68744
+        },
+        "5": {
+          "color Red! they tell the story": 0.6758,
+          "color Red, they tell the story": 0.66936,
+          "color Red. they tell the story": 0.67071,
+          "color Red they tell the story": 0.65672,
+          "cold. Real they tell the story": 0.66739
+        },
+        "6": {
+          "of a song that only the his": 0.77209,
+          "of a song that only the, his": 0.73077,
+          "of a song that only his": 0.68835,
+          "of a song that only the his true": 0.71393
+        },
+        "7": {
+          "lover may hear.": 0.76601,
+          "lover may hear": 0.76467,
+          "lover may hear,": 0.76302,
+          "lover may hear!": 0.76116,
+          "lover may bear.": 0.76696,
+          "true lover may hear.": 0.57288
+        }
+      }
+    },
+    {
+      "model": [
+        "ROCK.TTF",
+        9,
+        0
+      ],
+      "font_sha256": "0c61e5ce8296a55761cdb9d350d4c990be4cda8890cc70f2abdedfc357f96d00",
+      "scores": {
+        "2": {
+          "of 11 tablets Resting in the": 0.77492,
+          "of 12 tablets Resting in the": 0.76525,
+          "of 11 tablets resting in the": 0.70035,
+          "of 11 tablets Resting in one": 0.74301
+        },
+        "4": {
+          "the 12th is a Herring of the": 0.70246,
+          "the 12th is a Herring of one": 0.68061,
+          "the 12th in a Herring of the": 0.66889,
+          "the 12th is a Herring of teh": 0.67726
+        },
+        "5": {
+          "color Red! they tell the story": 0.76644,
+          "color Red, they tell the story": 0.76409,
+          "color Red. they tell the story": 0.76451,
+          "color Red they tell the story": 0.59543,
+          "cold. Real they tell the story": 0.72376
+        },
+        "6": {
+          "of a song that only the his": 0.58979,
+          "of a song that only the, his": 0.63001,
+          "of a song that only his": 0.56636,
+          "of a song that only the his true": 0.54439
+        },
+        "7": {
+          "lover may hear.": 0.78677,
+          "lover may hear": 0.78825,
+          "lover may hear,": 0.786,
+          "lover may hear!": 0.77945,
+          "lover may bear.": 0.83028,
+          "true lover may hear.": 0.53237
+        }
+      }
+    }
+  ]
+}

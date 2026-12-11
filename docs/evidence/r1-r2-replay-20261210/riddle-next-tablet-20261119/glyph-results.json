@@ -1,0 +1,878 @@
+{
+  "registration": {
+    "x": 2,
+    "baseline": 9
+  },
+  "stages": [
+    0.0,
+    11.81081081081081,
+    23.95,
+    38.4,
+    61.21052631578947,
+    67.76,
+    87.5909090909091,
+    103.86666666666666,
+    119.46551724137932,
+    138.27777777777777,
+    151.57142857142858,
+    168.30769230769232,
+    183.0909090909091,
+    200.7,
+    214.0,
+    230.41666666666666,
+    251.6206896551724
+  ],
+  "opacity": [
+    0.0,
+    0.0,
+    0.08452380952380953,
+    0.12,
+    0.17549261083743845,
+    0.2,
+    0.25806451612903225,
+    0.3076923076923077,
+    0.35714285714285715,
+    0.4264069264069264,
+    0.5,
+    0.5833333333333334,
+    0.625,
+    0.6876847290640394,
+    0.7965517241379311,
+    0.8722826086956521,
+    1.0
+  ],
+  "result": {
+    "line1": {
+      "best_of_list": "1The old King had a Dream",
+      "errors": {
+        "1The old King had a Dream": 0.8578613631491887,
+        "IThe old King had a Dream": 120.86125320203769,
+        "1The old king had a Dream": 3.9345736601752677,
+        "The old King had a Dream": 104.20604775277047
+      },
+      "discriminating_sites": {
+        "IThe old King had a Dream": {
+          "different_pixels": 524,
+          "winner_squared_error": 0.8478038773377379,
+          "alternative_squared_error": 120.85119571622624
+        },
+        "1The old king had a Dream": {
+          "different_pixels": 31,
+          "winner_squared_error": 0.054574230445400065,
+          "alternative_squared_error": 3.131286527471479
+        },
+        "The old King had a Dream": {
+          "different_pixels": 510,
+          "winner_squared_error": 0.8478038773377379,
+          "alternative_squared_error": 104.19599026695903
+        }
+      }
+    },
+    "line2": {
+      "best_of_list": "of 11 tablets Resting in the",
+      "errors": {
+        "of 11 tablets Resting in the": 0.8864976585720332,
+        "of 12 tablets Resting in the": 3.3099041321261575,
+        "of 11 tablets Resting in one": 13.234834714243984
+      },
+      "discriminating_sites": {
+        "of 12 tablets Resting in the": {
+          "different_pixels": 16,
+          "winner_squared_error": 0.013846775798376669,
+          "alternative_squared_error": 2.4372532493525005
+        },
+        "of 11 tablets Resting in one": {
+          "different_pixels": 62,
+          "winner_squared_error": 0.10877974029019478,
+          "alternative_squared_error": 12.457116795962147
+        }
+      }
+    },
+    "line3": {
+      "best_of_list": "fragrant Forest(beware for",
+      "errors": {
+        "fragrant Forest(beware for": 1.8850485838582174,
+        "fragrant Forest,beware for": 3.6986607976667267,
+        "fragrant Forest, beware for": 54.94779000258916,
+        "fragrant Forest beware for": 3.6472827501725016,
+        "fragrant Forest;beware for": 3.6019892067583665,
+        "fragrant Forest.beware for": 3.5725848593467555
+      },
+      "discriminating_sites": {
+        "fragrant Forest,beware for": {
+          "different_pixels": 15,
+          "winner_squared_error": 0.036736153068883434,
+          "alternative_squared_error": 1.8503483668773923
+        },
+        "fragrant Forest, beware for": {
+          "different_pixels": 208,
+          "winner_squared_error": 0.449580239598431,
+          "alternative_squared_error": 53.51232165832938
+        },
+        "fragrant Forest beware for": {
+          "different_pixels": 12,
+          "winner_squared_error": 0.036736153068883434,
+          "alternative_squared_error": 1.7989703193831676
+        },
+        "fragrant Forest;beware for": {
+          "different_pixels": 15,
+          "winner_squared_error": 0.036736153068883434,
+          "alternative_squared_error": 1.7536767759690324
+        },
+        "fragrant Forest.beware for": {
+          "different_pixels": 13,
+          "winner_squared_error": 0.036736153068883434,
+          "alternative_squared_error": 1.7242724285574216
+        }
+      }
+    },
+    "line4": {
+      "best_of_list": "the 12th is a Herring of the",
+      "errors": {
+        "the 12th is a Herring of the": 2.5362941848262355,
+        "the 12th in a Herring of the": 40.587699804834045,
+        "the 12th is a Herring of one": 15.196146637879492,
+        "the 12th is a Herring of teh": 10.22202828285042
+      },
+      "discriminating_sites": {
+        "the 12th in a Herring of the": {
+          "different_pixels": 279,
+          "winner_squared_error": 2.2789065038968124,
+          "alternative_squared_error": 40.330312123904626
+        },
+        "the 12th is a Herring of one": {
+          "different_pixels": 62,
+          "winner_squared_error": 0.14274746395733862,
+          "alternative_squared_error": 12.802599917010593
+        },
+        "the 12th is a Herring of teh": {
+          "different_pixels": 50,
+          "winner_squared_error": 0.11654909320739511,
+          "alternative_squared_error": 7.80228319123158
+        }
+      }
+    },
+    "line5": {
+      "best_of_list": "color Red) they tell the story",
+      "errors": {
+        "color Red) they tell the story": 1.8608813732380747,
+        "color Red! they tell the story": 2.5557609171763005,
+        "color Red, they tell the story": 3.2036412674771375,
+        "color Red. they tell the story": 3.071667364029376,
+        "color Red they tell the story": 82.0961667106397,
+        "cold. Real they tell the story": 51.85055583354842
+      },
+      "discriminating_sites": {
+        "color Red! they tell the story": {
+          "different_pixels": 14,
+          "winner_squared_error": 0.5028919473481926,
+          "alternative_squared_error": 1.1977714912864186
+        },
+        "color Red, they tell the story": {
+          "different_pixels": 16,
+          "winner_squared_error": 0.5028919473481928,
+          "alternative_squared_error": 1.845651841587255
+        },
+        "color Red. they tell the story": {
+          "different_pixels": 14,
+          "winner_squared_error": 0.5028919473481926,
+          "alternative_squared_error": 1.7136779381394935
+        },
+        "color Red they tell the story": {
+          "different_pixels": 357,
+          "winner_squared_error": 1.5248827663926445,
+          "alternative_squared_error": 81.76016810379429
+        },
+        "cold. Real they tell the story": {
+          "different_pixels": 379,
+          "winner_squared_error": 1.641055963897895,
+          "alternative_squared_error": 51.63073042420824
+        }
+      }
+    },
+    "line6": {
+      "best_of_list": "of a song that only the his",
+      "errors": {
+        "of a song that only the his": 1.256395943384267,
+        "of a song that only the, his": 13.787094338668776,
+        "of a song that only the his true": 18.284062041620757,
+        "of a song that only his": 23.863704866178676
+      },
+      "discriminating_sites": {
+        "of a song that only the, his": {
+          "different_pixels": 73,
+          "winner_squared_error": 0.16222973152853806,
+          "alternative_squared_error": 12.692928126813046
+        },
+        "of a song that only the his true": {
+          "different_pixels": 55,
+          "winner_squared_error": 0.0,
+          "alternative_squared_error": 17.027666098236494
+        },
+        "of a song that only his": {
+          "different_pixels": 111,
+          "winner_squared_error": 0.6190053442942994,
+          "alternative_squared_error": 23.226314267088707
+        }
+      }
+    },
+    "line7": {
+      "best_of_list": "lover may hear",
+      "errors": {
+        "lover may hear": 0.8114231399375781,
+        "lover may hear.": 1.0588230915750587,
+        "lover may hear,": 1.3002728192944155,
+        "lover may hear!": 3.186133771362096,
+        "lover may bear": 1.9407676965454437,
+        "true lover may hear": 60.91984611417247
+      },
+      "discriminating_sites": {
+        "lover may hear.": {
+          "different_pixels": 2,
+          "winner_squared_error": 0.33284023668639046,
+          "alternative_squared_error": 0.580240188323871
+        },
+        "lover may hear,": {
+          "different_pixels": 4,
+          "winner_squared_error": 0.33284023668639046,
+          "alternative_squared_error": 0.8216899160432275
+        },
+        "lover may hear!": {
+          "different_pixels": 5,
+          "winner_squared_error": 0.0,
+          "alternative_squared_error": 2.3747106314245174
+        },
+        "lover may bear": {
+          "different_pixels": 13,
+          "winner_squared_error": 0.04525124977547685,
+          "alternative_squared_error": 1.1745958063833424
+        },
+        "true lover may hear": {
+          "different_pixels": 321,
+          "winner_squared_error": 0.4479423891895429,
+          "alternative_squared_error": 60.55636536342444
+        }
+      }
+    },
+    "detached": {
+      "best_of_list": "the",
+      "errors": {
+        "the": 0.6128188272904165,
+        "one": 11.145648213161676,
+        "teh": 7.937185748620872,
+        "The": 18.21975573635175
+      },
+      "discriminating_sites": {
+        "one": {
+          "different_pixels": 62,
+          "winner_squared_error": 0.6128188272904166,
+          "alternative_squared_error": 11.145648213161676
+        },
+        "teh": {
+          "different_pixels": 50,
+          "winner_squared_error": 0.4473967948629728,
+          "alternative_squared_error": 7.771763716193427
+        },
+        "The": {
+          "different_pixels": 74,
+          "winner_squared_error": 0.6128188272904165,
+          "alternative_squared_error": 18.21975573635175
+        }
+      }
+    }
+  },
+  "single_character_screen": {
+    "line3": {
+      "fragrant Forest(beware for": 1.88505,
+      "fragrant Forest)beware for": 2.36717,
+      "fragrant Forest!beware for": 2.89567,
+      "fragrant Forest|beware for": 2.9145,
+      "fragrant Forest\\beware for": 3.06303,
+      "fragrant Forest/beware for": 3.39432,
+      "fragrant Forestrbeware for": 3.47931,
+      "fragrant Forest:beware for": 3.49843,
+      "fragrant Forest.beware for": 3.57258,
+      "fragrant Forest;beware for": 3.60199,
+      "fragrant Forest beware for": 3.64728,
+      "fragrant Forest,beware for": 3.69866
+    },
+    "line5": {
+      "color Red) they tell the story": 1.86088,
+      "color Red( they tell the story": 2.4713,
+      "color Red! they tell the story": 2.55576,
+      "color Red. they tell the story": 3.07167,
+      "color Redr they tell the story": 3.10739,
+      "color Red, they tell the story": 3.20364,
+      "color Red: they tell the story": 3.21363,
+      "color Red; they tell the story": 3.31919,
+      "color Red/ they tell the story": 3.31937,
+      "color Red  they tell the story": 3.325,
+      "color Red| they tell the story": 3.41902,
+      "color Red- they tell the story": 3.43914
+    },
+    "line7-terminal": {
+      "lover may hear": 0.81142,
+      "lover may hear ": 0.81142,
+      "lover may hear`": 0.97906,
+      "lover may hear.": 1.05882,
+      "lover may hear'": 1.09338,
+      "lover may hear,": 1.30027,
+      "lover may heari": 1.38901,
+      "lover may hear:": 1.67765,
+      "lover may hearl": 1.71607,
+      "lover may hear;": 1.74912,
+      "lover may hear\"": 1.77037,
+      "lover may hear^": 1.95805
+    }
+  },
+  "single_character_letter_controls": {
+    "line1": {
+      "1The old King had a Dream": 0.85786,
+      "1The old Xing had a Dream": 2.35858,
+      "1The old hing had a Dream": 3.85596,
+      "1The old king had a Dream": 3.93457,
+      "1The old ning had a Dream": 4.16613,
+      "1The old xing had a Dream": 4.34715,
+      "1The old Ying had a Dream": 4.60235,
+      "1The old ding had a Dream": 4.64925,
+      "1The old $ing had a Dream": 4.85865,
+      "1The old uing had a Dream": 4.87081,
+      "1The old qing had a Dream": 5.2906,
+      "1The old bing had a Dream": 5.29773
+    },
+    "line2": {
+      "of 11 tablets Resting in the": 0.8865,
+      "of 11 tablets Nesting in the": 4.44007,
+      "of 11 tablets &esting in the": 5.20863,
+      "of 11 tablets Desting in the": 5.87852,
+      "of 11 tablets Cesting in the": 6.15195,
+      "of 11 tablets Gesting in the": 7.15595,
+      "of 11 tablets Oesting in the": 7.2367,
+      "of 11 tablets Hesting in the": 7.31273,
+      "of 11 tablets Uesting in the": 7.70273,
+      "of 11 tablets Qesting in the": 7.88173,
+      "of 11 tablets Pesting in the": 26.89969,
+      "of 11 tablets 5esting in the": 28.97059
+    },
+    "line4": {
+      "the 12th is a Herring of the": 2.53629,
+      "the 12th is a Nerring of the": 5.46397,
+      "the 12th is a Uerring of the": 7.34355,
+      "the 12th is a Rerring of the": 8.85206,
+      "the 12th is a &erring of the": 9.29512,
+      "the 12th is a Derring of the": 9.75154,
+      "the 12th is a Cerring of the": 10.01172,
+      "the 12th is a Gerring of the": 10.12925,
+      "the 12th is a Oerring of the": 10.38069,
+      "the 12th is a Qerring of the": 11.02663,
+      "the 12th is a <erring of the": 33.771,
+      "the 12th is a +erring of the": 34.00253
+    },
+    "line6": {
+      "of a song that only the his": 1.2564,
+      "of a song rhat only the his": 3.10176,
+      "of a song fhat only the his": 3.94134,
+      "of a song :hat only the his": 4.19444,
+      "of a song ;hat only the his": 4.31529,
+      "of a song (hat only the his": 4.331,
+      "of a song \\hat only the his": 4.56039,
+      "of a song )hat only the his": 4.59983,
+      "of a song !hat only the his": 4.71725,
+      "of a song .hat only the his": 5.15037,
+      "of a song |hat only the his": 5.17231,
+      "of a song /hat only the his": 5.19239
+    },
+    "line7": {
+      "lover may hear": 0.81142,
+      "Iover may hear": 1.01962,
+      "iover may hear": 1.06954,
+      "'over may hear": 1.68927,
+      "Jover may hear": 2.02017,
+      "jover may hear": 2.03383,
+      ")over may hear": 36.71289,
+      "(over may hear": 36.86898,
+      "rover may hear": 37.22358,
+      "\\over may hear": 37.40694,
+      ":over may hear": 37.47511,
+      ".over may hear": 37.49354
+    }
+  },
+  "squared_errors_raw_pixel_weighted": {
+    "line3": {
+      "fragrant Forest(beware for": 2546.48,
+      "fragrant Forest)beware for": 2944.3,
+      "fragrant Forest|beware for": 3035.32,
+      "fragrant Forest!beware for": 3312.18,
+      "fragrant Forest[beware for": 3908.16
+    },
+    "line5": {
+      "color Red) they tell the story": 665.85,
+      "color Red( they tell the story": 923.62,
+      "color Red. they tell the story": 951.83,
+      "color Red  they tell the story": 995.22,
+      "color Red/ they tell the story": 996.11
+    },
+    "line7-terminal": {
+      "lover may hear": 552.11,
+      "lover may hear ": 552.11,
+      "lover may hear`": 598.73,
+      "lover may hear'": 648.24,
+      "lover may hear\"": 765.35
+    },
+    "line1": {
+      "1The old King had a Dream": 1461.53,
+      "1The old king had a Dream": 3413.44,
+      "1The old Xing had a Dream": 3427.23,
+      "1The old hing had a Dream": 3446.44,
+      "1The old $ing had a Dream": 3595.89
+    },
+    "line2": {
+      "of 11 tablets Resting in the": 652.71,
+      "of 11 tablets &esting in the": 4254.1,
+      "of 11 tablets Nesting in the": 4884.03,
+      "of 11 tablets Desting in the": 5553.73,
+      "of 11 tablets Cesting in the": 6447.3
+    },
+    "line4": {
+      "the 12th is a Herring of the": 590.38,
+      "the 12th is a Nerring of the": 2625.86,
+      "the 12th is a Rerring of the": 4470.56,
+      "the 12th is a Uerring of the": 6134.3,
+      "the 12th is a &erring of the": 7520.62
+    },
+    "line6": {
+      "of a song that only the his": 582.56,
+      "of a song rhat only the his": 2318.07,
+      "of a song :hat only the his": 3586.01,
+      "of a song ;hat only the his": 3637.11,
+      "of a song /hat only the his": 3724.22
+    },
+    "line7": {
+      "lover may hear": 552.11,
+      "Iover may hear": 1048.96,
+      "iover may hear": 1101.59,
+      "'over may hear": 1228.39,
+      "jover may hear": 2247.76
+    }
+  },
+  "parenthetical_case_controls_unweighted_and_raw_pixel": [
+    {
+      "site": "line3",
+      "token": "beware",
+      "alternative_character": "B",
+      "different_pixels": 30,
+      "known_squared_error": [
+        0.11142,
+        71.52
+      ],
+      "toggled_squared_error": [
+        5.67167,
+        5639.07
+      ]
+    },
+    {
+      "site": "line3",
+      "token": "for",
+      "alternative_character": "F",
+      "different_pixels": 57,
+      "known_squared_error": [
+        0.12724,
+        65.13
+      ],
+      "toggled_squared_error": [
+        14.23354,
+        10370.89
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "the",
+      "alternative_character": "T",
+      "different_pixels": 503,
+      "known_squared_error": [
+        2.5297,
+        582.38
+      ],
+      "toggled_squared_error": [
+        121.17087,
+        105826.65
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "12th",
+      "alternative_character": "T",
+      "different_pixels": 389,
+      "known_squared_error": [
+        2.44386,
+        444.26
+      ],
+      "toggled_squared_error": [
+        87.90954,
+        69740.79
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "is",
+      "alternative_character": "I",
+      "different_pixels": 12,
+      "known_squared_error": [
+        0.04331,
+        12.6
+      ],
+      "toggled_squared_error": [
+        0.29757,
+        59.61
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "a",
+      "alternative_character": "A",
+      "different_pixels": 26,
+      "known_squared_error": [
+        0.05721,
+        14.82
+      ],
+      "toggled_squared_error": [
+        8.19638,
+        5583.45
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "Herring",
+      "alternative_character": "h",
+      "different_pixels": 235,
+      "known_squared_error": [
+        2.06487,
+        247.87
+      ],
+      "toggled_squared_error": [
+        34.81802,
+        21336.57
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "of",
+      "alternative_character": "O",
+      "different_pixels": 112,
+      "known_squared_error": [
+        0.24577,
+        121.32
+      ],
+      "toggled_squared_error": [
+        19.90491,
+        14330.58
+      ]
+    },
+    {
+      "site": "line4",
+      "token": "the",
+      "alternative_character": "T",
+      "different_pixels": 74,
+      "known_squared_error": [
+        0.14275,
+        52.06
+      ],
+      "toggled_squared_error": [
+        20.89153,
+        14333.71
+      ]
+    },
+    {
+      "site": "line5",
+      "token": "color",
+      "alternative_character": "C",
+      "different_pixels": 541,
+      "known_squared_error": [
+        1.78263,
+        627.5
+      ],
+      "toggled_squared_error": [
+        120.20205,
+        99932.09
+      ]
+    },
+    {
+      "site": "line5",
+      "token": "Red",
+      "alternative_character": "r",
+      "different_pixels": 437,
+      "known_squared_error": [
+        1.70262,
+        448.72
+      ],
+      "toggled_squared_error": [
+        99.62169,
+        70749.73
+      ]
+    }
+  ],
+  "terminal_character_only_plus_minus_one_pixel": [
+    {
+      "character": ".",
+      "shift_x": -1,
+      "error": 0.4626253530758288
+    },
+    {
+      "character": ",",
+      "shift_x": -1,
+      "error": 0.5892226933386826
+    },
+    {
+      "character": "",
+      "shift_x": -1,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": "",
+      "shift_x": 0,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": "",
+      "shift_x": 1,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": " ",
+      "shift_x": -1,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": " ",
+      "shift_x": 0,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": " ",
+      "shift_x": 1,
+      "error": 0.8114231399375781
+    },
+    {
+      "character": "`",
+      "shift_x": -1,
+      "error": 0.9790590244098967
+    },
+    {
+      "character": "`",
+      "shift_x": 0,
+      "error": 0.9790590244098967
+    },
+    {
+      "character": "`",
+      "shift_x": 1,
+      "error": 0.9790590244098967
+    },
+    {
+      "character": ":",
+      "shift_x": -1,
+      "error": 1.0299722537507578
+    }
+  ],
+  "independent_mark_mirroring": {
+    "same_orientation": 0.6706195846843667,
+    "horizontally_mirrored": 0.775032064085084
+  },
+  "individual_mark_samples": {
+    "line3": {
+      "observed": [
+        [
+          0.0,
+          0.26,
+          0.17
+        ],
+        [
+          0.0,
+          0.53,
+          0.0
+        ],
+        [
+          0.12,
+          0.42,
+          0.0
+        ],
+        [
+          0.19,
+          0.4,
+          0.0
+        ],
+        [
+          0.14,
+          0.56,
+          0.0
+        ],
+        [
+          0.0,
+          0.71,
+          0.0
+        ],
+        [
+          0.0,
+          0.38,
+          0.25
+        ]
+      ],
+      "reference_background": [
+        [
+          48,
+          62,
+          47
+        ],
+        [
+          39,
+          49,
+          38
+        ],
+        [
+          40,
+          40,
+          32
+        ],
+        [
+          32,
+          25,
+          23
+        ],
+        [
+          28,
+          18,
+          18
+        ],
+        [
+          30,
+          17,
+          16
+        ],
+        [
+          30,
+          8,
+          8
+        ]
+      ],
+      "best_five_shapes": [
+        [
+          0.03674,
+          "("
+        ],
+        [
+          0.36113,
+          "|"
+        ],
+        [
+          0.51885,
+          ")"
+        ],
+        [
+          0.88179,
+          "["
+        ],
+        [
+          1.04736,
+          "!"
+        ]
+      ]
+    },
+    "line5": {
+      "observed": [
+        [
+          0.15,
+          0.67,
+          0.0
+        ],
+        [
+          0.0,
+          0.67,
+          0.15
+        ],
+        [
+          0.0,
+          0.31,
+          0.26
+        ],
+        [
+          0.0,
+          0.25,
+          0.41
+        ],
+        [
+          0.0,
+          0.57,
+          0.21
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.12,
+          0.5,
+          0.0
+        ]
+      ],
+      "reference_background": [
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          16,
+          9,
+          13
+        ],
+        [
+          13,
+          26,
+          27
+        ],
+        [
+          21,
+          24,
+          17
+        ],
+        [
+          19,
+          7,
+          28
+        ],
+        [
+          31,
+          0,
+          34
+        ],
+        [
+          25,
+          12,
+          34
+        ]
+      ],
+      "best_five_shapes": [
+        [
+          0.50289,
+          ")"
+        ],
+        [
+          1.11331,
+          "("
+        ],
+        [
+          1.16786,
+          "]"
+        ],
+        [
+          1.19777,
+          "!"
+        ],
+        [
+          1.35598,
+          "|"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "book_sha256": "b66cfab2ac8fa274638036caeb9e06518f03798c84661601c95abcfccf50e33f",
+  "coordinate_receipt_sha256_after_lf_and_strip": "58fcc5651f8b672cfa328caaf9249c70a9a2a6cf3338dd971d1bac86a65b8542",
+  "raw_tokens_in_order": [
+    "Queen",
+    "made",
+    "drawn",
+    "death",
+    "Mesopotamian",
+    "father",
+    "Uruk",
+    "in",
+    "eight",
+    "After",
+    "goddess",
+    "savage",
+    "RETURN",
+    "yet",
+    "quay",
+    "axe",
+    "eight",
+    "Mountain",
+    "drinking",
+    "sun",
+    "Weeps",
+    "quick",
+    "ominous",
+    "Cedars",
+    "Long",
+    "You",
+    "mother",
+    "Voice",
+    "six",
+    "killed",
+    "Voice",
+    "JOURNEY",
+    "four",
+    "Persian",
+    "Young",
+    "measured",
+    "six",
+    "under",
+    "overthrew",
+    "three",
+    "in",
+    "Queen",
+    "seven",
+    "Would",
+    "Collective",
+    "Voice"
+  ],
+  "direct_cid": "QmddMfUi8AgsRyqa8MdsWqoCLYmV6kVJ4PYm6uo3iQ7WCV",
+  "digits_all_spelled": 7,
+  "bare_token_count": 46,
+  "V_options": [
+    [
+      379,
+      12,
+      "Voice"
+    ],
+    [
+      1158,
+      13,
+      "Van."
+    ]
+  ],
+  "eligible_counts_cleaned_then_bare": {
+    "Q": [
+      9,
+      9
+    ],
+    "m": [
+      716,
+      542
+    ],
+    "d": [
+      621,
+      475
+    ],
+    "M": [
+      56,
+      26
+    ],
+    "f": [
+      845,
+      665
+    ],
+    "U": [
+      136,
+      67
+    ],
+    "i": [
+      773,
+      726
+    ],
+    "8": [
+      3,
+      3
+    ],
+    "A": [
+      186,
+      128
+    ],
+    "g": [
+      497,
+      393
+    ],
+    "s": [
+      1137,
+      895
+    ],
+    "R": [
+      8,
+      6
+    ],
+    "y": [
+      448,
+      401
+    ],
+    "q": [
+      17,
+      9
+    ],
+    "a": [
+      1765,
+      1658
+    ],
+    "W": [
+      133,
+      101
+    ],
+    "o": [
+      1165,
+      1115
+    ],
+    "C": [
+      19,
+      13
+    ],
+    "L": [
+      70,
+      47
+    ],
+    "Y": [
+      28,
+      16
+    ],
+    "V": [
+      2,
+      1
+    ],
+    "6": [
+      13,
+      8
+    ],
+    "k": [
+      100,
+      79
+    ],
+    "J": [
+      2,
+      2
+    ],
+    "4": [
+      8,
+      3
+    ],
+    "P": [
+      15,
+      6
+    ],
+    "u": [
+      128,
+      104
+    ],
+    "3": [
+      14,
+      6
+    ],
+    "7": [
+      35,
+      28
+    ]
+  },
+  "positions_with_single_bare_option": [
+    28,
+    31,
+    46
+  ],
+  "single_draw_bare_probability_product": {
+    "all": 7.225406196068184e-08,
+    "excluding_V_and_digits": 1.1871743791595362e-05
+  },
+  "simple_rule_coordinate_matches": {
+    "first": 9,
+    "last": 7,
+    "next_after_previous_actual_wrapping": 13
+  },
+  "all_adjacent_gaps": {
+    "uniform_among_bare_matching_initial": {
+      "trials": 20000,
+      "observed_mean_line_gap": 194.53333333333333,
+      "simulation_median": 371.0444444444444,
+      "simulations_at_or_below_observed": 0
+    },
+    "uniform_among_bare_matching_exact_word": {
+      "trials": 20000,
+      "observed_mean_line_gap": 194.53333333333333,
+      "simulation_median": 350.2888888888889,
+      "simulations_at_or_below_observed": 0
+    }
+  }
+}

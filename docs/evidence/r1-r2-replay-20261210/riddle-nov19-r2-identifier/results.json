@@ -1,0 +1,151 @@
+{
+  "source": {
+    "id": "zrUfKaKV",
+    "transaction": "0xcae4b15350b3ccc2b37fec5caa718560241ec181bc49741d5d1199d1d32412d4",
+    "input": "0x7a7255664b614b56",
+    "tag": "Software = RYO OS 0.43",
+    "plaintextHash": "2a77d034354b3ee698dd0266f93dfd5627e033cb8f79ec891498b80b7eab0e52",
+    "verseHash": "c1dfa2443b0a167034ae06ea67bcac44f1c3714d54a8c671d971b9613f5de19a"
+  },
+  "caseControls": {
+    "forward": {
+      "bits": "00101011",
+      "decimal": 43
+    },
+    "reverse": {
+      "bits": "11010100",
+      "decimal": 212
+    },
+    "inverted": {
+      "bits": "11010100",
+      "decimal": 212
+    },
+    "reverseInverted": {
+      "bits": "00101011",
+      "decimal": 43
+    }
+  },
+  "comparableKnownIDs": [
+    {
+      "id": "58bZfQ1",
+      "eightAsciiLetters": false
+    },
+    {
+      "id": "yhcajZq0",
+      "eightAsciiLetters": false
+    }
+  ],
+  "literal": {
+    "ascii": "+",
+    "r2Token42to44": [
+      "it",
+      "actually",
+      "means"
+    ]
+  },
+  "shapes": {
+    "poemBytes": 273,
+    "r2WhitespaceTokens": 273,
+    "alphabeticWords": 270,
+    "punctuationOnly": [
+      "."
+    ],
+    "upperHexLetters": 0,
+    "lowerHexLetters": 285
+  },
+  "alignedMarkers": {
+    "forward": {
+      "verseUppercaseToR2Initial": "t",
+      "r2CapitalizedTokenToVerseCharacter": "   y ha",
+      "verseDigitToR2Initial": "'dap"
+    },
+    "reverseTokenOrder": {
+      "verseUppercaseToR2Initial": "a",
+      "r2CapitalizedTokenToVerseCharacter": "egtrfy ",
+      "verseDigitToR2Initial": "goos"
+    }
+  },
+  "imageDimensionRule": {
+    "width": {
+      "dimension": 640,
+      "start": 320,
+      "stride": 641,
+      "bytes": 1442,
+      "sha256": "2a77d034354b3ee698dd0266f93dfd5627e033cb8f79ec891498b80b7eab0e52",
+      "printableOrLF": 1442,
+      "equalsReading": true
+    },
+    "height": {
+      "dimension": 776,
+      "start": 388,
+      "stride": 777,
+      "bytes": 1442,
+      "sha256": "80a8b1d5b86fc336b2ef895c2628032c9466044361ee40e733adc15dd84d9202",
+      "printableOrLF": 1414,
+      "equalsReading": false
+    },
+    "neighboringWidths": [
+      {
+        "dimension": 638,
+        "start": 319,
+        "stride": 639,
+        "bytes": 1442,
+        "sha256": "9cdf9097f7dc8bfe1a6c72a5a7f73891b511d915e329a7bb86b2585ee122817a",
+        "printableOrLF": 608,
+        "equalsReading": false
+      },
+      {
+        "dimension": 642,
+        "start": 321,
+        "stride": 643,
+        "bytes": 1442,
+        "sha256": "528f9bb673e61ab840f41f19ac598d25906194fa59854f7396f87a6a219b6029",
+        "printableOrLF": 608,
+        "equalsReading": false
+      }
+    ],
+    "algebra": {
+      "length": 2884,
+      "inverseOfOriginalStep9": 1,
+      "fourNibbleRotation": 320
+    }
+  },
+  "layout": {
+    "upperLetters": "TITITOCAW",
+    "multipleSpaces": [
+      {
+        "zeroBasedOffset": 20,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 99,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 137,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 261,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 314,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 449,
+        "width": 2
+      },
+      {
+        "zeroBasedOffset": 1242,
+        "width": 3
+      },
+      {
+        "zeroBasedOffset": 1330,
+        "width": 2
+      }
+    ],
+    "nonemptyLineFirsts": "td123iaTg"
+  }
+}

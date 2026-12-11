@@ -1,0 +1,16 @@
+{
+  "target_sector450": "6c0f48f9",
+  "target_full": "64505dc5",
+  "radius_frames": 29400,
+  "window_candidates": [
+    1236
+  ],
+  "full_checks": [
+    {
+      "offset_frames": 1236,
+      "v1": "1a104cff",
+      "v2": "64505dc5",
+      "full_ar_match": true
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 **The known chains are reproduced. The evidence favors the manifesto and development message as their intended outputs.** [Endpoint assessment](ENDPOINT_ASSESSMENT.md).
 
+**December 10, 2026.** All 800 strip cell centers are accounted for. Across the full recording, 78 of 199 shuffled strips matched or beat the observed score. [Replay the tablet and audio comparisons](evidence/r1-r2-replay-20261210/README.md).
+
 ## November 19, 2026 · The June retrieval account and Ten’s audio replay
 
 The May 9 tablet identifies the exact audio. On June 9 hunters described downloading it, recognizing APE and extracting `enkidu.txt`. Wayback preserved their account roughly 41 seconds after the opening post. A dated archive of the APE download itself remains open. Ten matched the final 500 decoded bytes. [Archive, verse erratum, disputed caption and affine counterexample](evidence/r1-ten-june-20261119/README.md).
